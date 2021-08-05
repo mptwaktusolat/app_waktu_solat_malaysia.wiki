@@ -1,8 +1,3 @@
-Welcome to the App-Waktu-Solat-Malaysia wiki!
+## Welcome to the App-Waktu-Solat-Malaysia wiki!
 
-## Suggested API
-1. http://waktusolatapp.com/
-2. https://api.azanpro.com/reference/times/today
-3. https://mpt.i906.my/
-
-_All sources coming from JAKIM_
+![ App promo WAKTU SOLAT](https://user-images.githubusercontent.com/60868965/128392306-d7bb0f04-104d-44b1-9539-12305d59c7d7.png)
