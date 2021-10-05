@@ -112,89 +112,82 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Smaller loading indicator in About Page (10px less than the icon). Commit ref [d77e4ae](../commit/d77e4ae48725ca3babb823ce84e0201105770d0c)
 - ⬆️ Upgrade dependencies.
 
-<!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.25.133-pre.4%2B63 -->
+## [Ver `1.20.120`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.20.120%2B56) - 30 May 2021
 
-_Cleanup ongoing..._
+- ✨ Introducing **Onboarding screen**. This screen is shown when user open the app for the first time to setup few settings in app. User can 1) Set **location** and 2) Set **preferred theme**. Assets are from [BAM Free 3D Illustration Kit](https://www.uistore.design/items/bam-free-3d-illustration-kit/). Package used: [introduction_screen](https://pub.dev/packages/introduction_screen). Closes [#62](../issues/62).
+- Removed **Retry** button when get location throw an error. Side effect of `FutureBuilder` implementation.
+- The manual location chooser will **refresh** regardless of if the previous value is same.
+- Add `10`s timeout to get location method.
+- Changes `RichText` with `Text.rich` in `ZoneChooser` for Error Widget.
+- 🗃️ Changed my [Twitter](https://twitter.com/iqfareez) username in About page.
+- ⬆️ Upgrade and update dependencies (incl major).
+- 🚚 Refactor `ZoneChooser` class to be more modular so that it can be reusable by in Onboarding Screen.
+- 🚩 [DEBUG] Add Erase all data to clear all setting. Basically, a `GetStorage().erase`. You can find it after enabling app's developer mode.
+- 🚚 [CODE] Migrate from `GetX` to `Provider` for `ThemeController`.
+- 🚚 [CODE] Some methods are now marked as `static` so no need to create a new instance of them.
+- 🏗️ [CODE] Changed `StreamBuilder` to `FutureBuilder` method for fetching prayer time. As a result, I be able to get rid that old **BLoC** method implemented in app. This result in creating `LocationProvider` to assist the operation.
+  🚚 Change [bitly](http://bit.ly/MPTdl) link to [FDL](https://solat.page.link/get) link in copy and share message.
+- 🎨 Update **MPT theme** image. [031fd12](../commit/031fd1246da42970c04d614880e0464b60b5d49a)
+- 🔥 Remove extra space in ZoneChooser error dialog. [9bc1fb1](../commit/9bc1fb16a32fdb87c6bdf483457b5baab61f850f)
+- Snackbar after location has been selected is reduced to `1500`ms. [29147d2](../commit/29147d24f92af69a922c33626734c45904234bee)
+  🎨 Reorder About Page list items. Also, added some `padding` to copyright information. [de6adad](../commit/de6adad77874447507f7762cc16ed421917370ac)
+- Adding back location **position** in debug dialog. Also included in Send Feedback metadata.
+- Add more **debug toast** where it is necessary.
+- 🔥 Remove [get](https://pub.dev/packages/get) and [rxdart](https://pub.dev/packages/rxdart) from `pubspec.yaml` (but these packages are still used by some other dependencies)
+- 💄 Changed content padding values in setting some `AlertDialog`.
+- ➕ [email_validator](https://pub.dev/packages/email_validator). The feedback form will not send if incorrect email format is entered. However, user still can leave the email field empty.
+- ✨ Added **Frequently Asked Questions (FAQs)** page. Items are fetched from cloud database (Firestore). The page can be accessed from About Page or Send Feedback page.
+- Add `SizedBox` widget at the bottom of setting page to give it breathable space.
+- Bring back the **copyright** information in About Page.
+- Set `addDefaultShareMenuItem` to `true` and set colour `navigationBarColor` for Chrome Custom Tabs
+- Tell user (toast message) that they will receive a copy of their response if email address is provided.
+- Increase **divider thickness** to 2 in AboutPage.dart.
+- Added `more apps by me` link in AboutPage.dart.
+- Restructured text in AboutPage.dart; Added link to e-solat [Jakim page](https://www.e-solat.gov.my/) and [MPTi906 API](https://mpt.i906.my/api.html) website.
 
-Ver 1.20.120 - 30 May 2021 (VersionCode 56)
+## [Ver `1.18.98`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.18.98%2B51) - 13 April 2021 (
 
-✨ Introducing Onboarding screen. This screen is shown when user open the app for the first time before the main page shown. User can 1) Set location and 2) Set preferred theme. Assets are from BAM 3D assets. Package used: introduction_screen. Closes #62.
-🏗️ [CODE] Changed StreamBuilder to FutureBuilder method for fetching prayer time. As a result, I be able to get rid that old BLoC method implemented in app. This result in creating LocationProvider to assist the operation.
-🚚 Change bitly link to FDL link in copy and share message.
-Removed Retry button when get location throw an error. Fix for previous pre-release as in #64 (This issue comes after FutureBuilder implementation).
-The manual location chooser will refresh regardless of if the previous value is same. Eg: previous location is JHR01, the user opens manual location chooser and choose the same location. Previously, the app ignored but not now.
-Add 10 sec timeout to get location method in ZoneChooser.
-Changes RichText with Text.rich in ZoneChooser for Error Widget.
-🗃️ Changed my Twitter username in About page.
-⬆️ Upgrade and update dependencies (incl major).
-🚚 Refactor ZoneChooser class to be more modular so that it can be reusable by in Onboarding Screen.
-🚩 [DEBUG] Add Erase all data to clear all setting. Basically, a GetStorage().erase. You can find it after enabling app's developer mode.
-🚚 [CODE] Migrate from GetX to Provider for ThemeController.
-🚚 [CODE] Some methods are now marked as static so no need to create a new instance of them.
-🎨 Update MPT theme image. 031fd12
-🔥 Remove extra space in ZoneChooser error dialog. 9bc1fb1
-Snackbar after location has been selected is reduced to 1500ms. 29147d2
-🎨 Reorder About Page list items. Also, added some padding to copyright information. de6adad
-Adding back location position in debug dialog.
-Including location position in Send Feedback metadata.
-Add more debug toast where it is necessary.
-🔥 Remove get and rxdart from pubspec.yaml (but these packages are still used by some other dependencies)
-💄 Changed content padding values in setting some AlertDialog.
-➕ email_validator. The feedback form will not send if incorrect email format is entered. However, user still can leave the email field empty.
-✨ Added Frequently Asked Questions (FAQs) page. Items are fetched from cloud database (Firestore). The page can be accessed from About Page or Send Feedback page.
-Add SizedBox widget at the bottom of setting page to give it breathable space.
-Bring back the copyright information in About Page.
-Set addDefaultShareMenuItem to true and set colour navigationBarColor for Chrome Custom Tabs
-Tell user (toast message) that they will receive a copy of their response if email address is provided.
-Increase divider thickness to 2 in AboutPage.dart.
-Added more apps by me link in AboutPage.dart.
-Restructuring text in AboutPage.dart. Add link to e-solat Jakim page and MPTi906 API website.
+- 🩹 Temp fix for offsetted **hijri date** [#54](../issues/54), I just change the assignation for G`etStorage()` when app started. This will affect only for new installs, where `GetStorage()` object not existed yet, existing user will need to adjust the hijri date manually. Guide to change offset date can be find [here](http://bit.ly/mpthijrioffset).
+  Change colour for some elements.
+- Hide keyboard after press send in **Send feedback** option.
+- Change response text after submit feedback.
+- **Share/Copy** timetable now respect the offset-ed hijri day.
 
-Ver 1.18.98 - 13 April 2021 (VersionCode 51)
+## [Ver `1.18.97`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.18.98%2B51) - 28 March 2021
 
-🩹 Temp fix for hijri date #54, I just change the assignation for GetStorage() when app started. This will affect only for new installs, where GetStorage() object not existed yet, existing user will need to adjust the hijri date manually. Guide to change offset date can be find here.
-Change colour for some elements.
-Hide keyboard after press send in Send feedback option.
-Change response text after submit feedback.
-Share/Copy timetable now respect the offset-ed hijri day.
-Starting from now, [WEB] update please refer to GitHub Releases page.
+- **Flutter** 2.0
+- Added `Scrollbar` to the location lists.
+- ➕ [cloud_firestore](https://pub.dev/packages/cloud_firestore), [firebase_core](https://pub.dev/packages/firebase_core), [device_info](https://pub.dev/packages/device_info)
+- **Feedback page redesign**, user no longer use email as medium of sending the report. Now the data is transmitted via Firebase Firestore. The pro of this method is that user can remain **anonymous**, but it is recommended to **provide an email** address so that I can contact you for following up the issue.
+- 🎨 Redesign a little bit in AboutPage.dart including changing font in version text, bring down the copyright legalese.
+- ⬆️ Upgrade most dependencies to **null safety** versions.
+- Fix attempt for the [#56](../issues/56). Not sure about the issue tbh.
+- Fixed **offset Hijri date** on both web and Android (Issue [#59](../issues/59)) - Ability to adjust the offset by +-2 days.
+- [CODE] Enable `multidex` (Android)
+- 🔥 Code cleanup & minor UI fix.
 
-Ver 1.18.97 - 28 March 2021 (VersionCode 50)
+## [Ver `1.15.94`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.15.93%2B46) - 28 February 2021
 
-Update Flutter framework version to 2.0 (beta)
-Added Scrollbar to the location lists.
-➕ cloud_firestore, firebase_core, device_info
-Redesign feedback page, user no longer use email as medium of sending the report. Now the data is transmitted via Firebase Firestore. The pro of this method is that user can remain anonymous, but it is recommended to provide an email address so that I can contact you for following up the issue.
-🔥 Remove AppInformation.dartimplementation, it is like duplicate of PackageInfo().
-🎨 Redesign a little bit in AboutPage.dart. Change font in version text, bring down the copyright legalese.
-⬆️ Upgrade most dependencies to null safety versions (but the project itself not yet migrated)
-Maybe fix the #56. The issue is not occuring after dependencies upgrade so far.
-Fix URL to type Uri instead of String. (Error after upgrade dependencies)
-Offset Hijri date fix on both web and Android (Issue #59). Ability to adjust the offset by +-2 days (Android only).
-🎨 Change slider colour to match other elements.
-[CODE] multidex (Android)
-[WEB] Use Firebase dynamic link in menu instead of direct Google Play Store link. What is the function of Firebase dynamic link you may ask? Click here.
+- ✨ Introduced **Share to WhatsApp** option. The texts will be formatted beautifully (**bold**, _italic_ etc.) Default setting can be changed in Setting page. So, there are three options of sharing now. **1- Ask, 2- Plain Text, 3-WhatsApp**.
+- ✨ **Adjustable prayer time text** sizes. Defaulted to size **14**. Minimum is **12** and can go up to **22**. Issue [#8](../issues/8).
+- Add `http://` to links so other apps _(e.g.: WhatsApp/Telegram)_ can generate a link preview.
+- Upgraded 8 dependencies! Including [flutter_svg](https://pub.dev/packages/flutter_svg) that caused the release to be delayed [(dnfield/flutter_svg#479)](https://github.com/dnfield/flutter_svg/issues/479)
+- Fix `CircularProgressIndicator` weird size in About page.
+- Add share **subject** parameter, useful for example, email app.
+- :globe_with_meridians: Added open on [**web**](https://waktusolat.web.app/).
+- Fix some Flutter **button deprecation** including `OutlineButton`, `RaisedButton` & `FlatButton`. [Flutter notice](https://docs.google.com/document/d/1yohSuYrvyya5V1hB6j9pJskavCdVq9sVeTqSoEPsWH0/edit?usp=sharing).
+- Change some random information. Yea random typo, grammar itu ini.
+- Change `Accept this location` to `Set this location` in locationChooser dialog.
+- [CODE] Upgrade f[lutter_local_notification](https://pub.dev/packages/flutter_local_notifications) to `4.0.1`, it has breaking changes. Looking at the [changelog](https://pub.dev/packages/flutter_local_notifications/changelog#400), I hoping there is some increase in notification scheduler performance.
+- Others (may) not documented.
 
-Ver 1.15.93 - 1 March 2021 (VersionCode 46)
+## [Ver `1.13.91-hotfix2`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.13.89-hotfix%2B42) - 19 February 2021
 
-✨ Share to WhatsApp setting. Default setting can be changed in Setting page. So, there are three options of sharing now. 1- Ask, 2- Plain Text, 3-WhatsApp. For WhatsApp, the texts will be formatted beautifully (bold, etc.)
-✨ As suggested by someone, prayer time text sizes can be changed. Defaulted to size 14. Minimum is 12 and can go up to 22. Issue #8.
-Add http:// to links so other apps (e.g.: WhatsApp/Telegram) can generate a link preview.
-Upgraded 8 dependencies! Including flutter_svg that caused the release to be delayed (dnfield/flutter_svg#479)
-Fix CircularProgressIndicator weird size in About page.
-Add share subject parameter, useful for example, email app.
-Added open on web option. Aha yup the new ✨mpt✨ is now available online 👀. Goto http://waktusolat.web.app . It is PWA so it can be installed on almost any platforms. In web, instead of showing JAKIM short code, it displayed all the districts (daerah). Btw http://malaysia-waktu-solat.web.app is still running but will no longer maintained. Web version development is on separate GitHub's branch, so this changelog is not applicable for web unless stated.
-Fix some Flutter button deprecation including OutlineButton, RaisedButton & FlatButton.
-Change some random information. Yea random typo, grammar itu ini.
-Change Accept this location to Set thislocation in locationChooser dialog.
-[CODE] Upgrade flutter_local_notification to 4.0.1, it has breaking changes. Looking at the changelog, I hoping there is some increase in notification scheduler performance.
-Others (may) not documented.
+- :globe_with_meridians: Custom fork [hijri](https://github.com/iqfareez/hijri_date) packages to make it more Malaysian friendly ([Huh?](../releases/tag/1.13.91-hotfix2%2B43#:~:text=so%20that%20tak%20guna%20sgt%20istilah%20mcm%20arabic%20tu)). Thanks to Aqil Mohd for the idea.
+- :rewind: Reverted to the **good old** [**mpti906**](https://mpt.i906.my/api/prayer/sgr-1) API (yes again hahaha), no longer use [JAKIM](https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=month&zone=SGR01) API because very often downtime and affected the user experience. Thanks to Aqil Mohd again.
+- Notification threshold until rescheduled reduced to two days (Previously three days).
 
-Ver 1.13.91-hotfix2 - 19 February 2021 (VersionCode 43)
-
-Custom fork hijri dependencies to make it more Malaysia friendly (?). Thanks to Aqil Mohd for the idea.
-Reverted to the good old mpti906 API (yes again hahaha), no longer use JAKIM API because very often downtime and affected the user experience. Thanks to Aqil Mohd again.
-Notification threshold until rescheduled reduced to two days (Previously three days).
+<!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.13.89-hotfix%2B42 -->
 
 Ver 1.13.89-hotfix - 19 February 2021 (VersionCode 42) - 80% rollout
 
