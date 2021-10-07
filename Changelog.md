@@ -10,7 +10,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver. `2.2.3`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.2.3%2B79) - 28 September 2021
 
-- 🩹 Fixed time from API is being **wrongly parsed** as 12-Hour system (supposedly 24-Hour system), causing wrong time shown for some zones (eg: Zohor time in Sabah). Issue [#85](../issues/85). Thank you, anonymous user for alerting me about this issue.
+- 🩹 Fixed time from API is being **wrongly parsed** as 12-Hour system (supposedly 24-Hour system), causing wrong time shown for some zones (eg: Zohor time in Sabah). Issue [#85](../issues/85). Thank you, anonymous user for alerting me about this issue. (Yes, this is repeated issue similar to `1.13.89-hotfix` update back then :man_facepalming:)
 - 💄 Minor UI change manual location chooser - cleaner header textstyle.
 - ⚗️ Temporary disable `Salam Jumaat` wish (`summary`) in notification. Issue [#81](../issues/81).
 
@@ -181,18 +181,19 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - [CODE] Upgrade f[lutter_local_notification](https://pub.dev/packages/flutter_local_notifications) to `4.0.1`, it has breaking changes. Looking at the [changelog](https://pub.dev/packages/flutter_local_notifications/changelog#400), I hoping there is some increase in notification scheduler performance.
 - Others (may) not documented.
 
-## [Ver `1.13.91-hotfix2`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.13.89-hotfix%2B42) - 19 February 2021
+## [Ver `1.13.91-hotfix2`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.13.91-hotfix2%2B43) - 19 February 2021
 
 - :globe_with_meridians: Custom fork [hijri](https://github.com/iqfareez/hijri_date) packages to make it more Malaysian friendly ([Huh?](../releases/tag/1.13.91-hotfix2%2B43#:~:text=so%20that%20tak%20guna%20sgt%20istilah%20mcm%20arabic%20tu)). Thanks to Aqil Mohd for the idea.
 - :rewind: Reverted to the **good old** [**mpti906**](https://mpt.i906.my/api/prayer/sgr-1) API (yes again hahaha), no longer use [JAKIM](https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=month&zone=SGR01) API because very often downtime and affected the user experience. Thanks to Aqil Mohd again.
 - Notification threshold until rescheduled reduced to two days (Previously three days).
 
+## [Ver `1.13.89-hotfix`](../releases/tag/1.13.89-hotfix%2B42) - 19 February 2021
+
+- Fixed **time conversion** conflict when converting 12:00 to epoch, and later affected UI view. It supposed to be converted to 12pm but it was converted to 12am (hshshhs😂). Closes [#49](../issues/49). Thanks to [butitik](https://github.com/butitik).
+- Change notification **naming convention** to Malay to make it consistent with the UI, however channel name not (yet) effected. Related to [#45](../issues/45). Thanks to Aqil Mohd.
+
 <!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.13.89-hotfix%2B42 -->
-
-Ver 1.13.89-hotfix - 19 February 2021 (VersionCode 42) - 80% rollout
-
-Fixed conflict time conversion when converting 12:00 to epoch, and later affected UI view. It supposed to be converted to 12pm but it was converted to 12am (hshshhs😂). Closes #49. Thanks to butitik.
-Change notification naming convention to Malay to make it consistent with the UI, however channel name not effected Related to #45 . Thanks to Aqil Mohd.
+<!-- TODO: Replace https://github.com/iqfareez/app_waktu_solat_malaysia with `..` -->
 
 Ver 1.13.87 - 17 February 2021 (VersionCode 41) - 40% rollout
 
