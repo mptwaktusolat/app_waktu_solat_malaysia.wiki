@@ -10,7 +10,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver. `2.2.3`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.2.3%2B79) - 28 September 2021
 
-- 🩹 Fixed time from API is being **wrongly parsed** as 12-Hour system (supposedly 24-Hour system), causing wrong time shown for some zones (eg: Zohor time in Sabah). Issue [#85](../issues/85). Thank you, anonymous user for alerting me about this issue. (Yes, this is repeated issue similar to `1.13.89-hotfix` update back then :man_facepalming:)
+- 🩹 Fixed time from API is being **wrongly parsed** as 12-Hour system (supposedly 24-Hour system), causing wrong time shown for some zones (eg: Zohor time in Sabah). Issue [#85](../issues/85). Thank you, anonymous user for alerting me about this issue. (Yes, this is repeated issue similar to [this](#ver-11389-hotfix---19-february-2021) update back then :man_facepalming:)
 - 💄 Minor UI change manual location chooser - cleaner header textstyle.
 - ⚗️ Temporary disable `Salam Jumaat` wish (`summary`) in notification. Issue [#81](../issues/81).
 
@@ -192,48 +192,49 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Fixed **time conversion** conflict when converting 12:00 to epoch, and later affected UI view. It supposed to be converted to 12pm but it was converted to 12am (hshshhs😂). Closes [#49](../issues/49). Thanks to [butitik](https://github.com/butitik).
 - Change notification **naming convention** to Malay to make it consistent with the UI, however channel name not (yet) effected. Related to [#45](../issues/45). Thanks to Aqil Mohd.
 
-<!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.13.89-hotfix%2B42 -->
+## [Ver `1.13.87`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.13.87%2B41) - 17 February 2021
+
+- Prayer time zone is now **detected in app**. This should fix the issue [#28](../issues/28) where some location is wrongly detected. Thanks to [geocoding](https://pub.dev/packages/geocoding) plugin that made this approach possible. This plugin uses Google Play Service API, so, devices like Huawei might not support this approach. (Previously, user location is sent to `mpti906` API for getting JAKIM code.). Honorable mention to Mr. Aizal Manan who contribute ideas in fixing the issue.
+- Prayer time data now fetched directly from [e-solat JAKIM](https://www.e-solat.gov.my/) API. No more [mpti906](https://mpt.i906.my/) API.
+- 🎉 Added **Qibla compass** feature. Thanks to [flutter_qiblah](https://pub.dev/packages/flutter_qiblah) and its example (I take most of the code from there hehe 👀)
+- Bump `compileSdkVerison` and `targetSdkVersion` to **`30`** (Android 11 support)
+- Change naming convention to Malay nomenclature [#45](../issues/45). However, notification name not effected (or the notification channel will be messed up).
+- 🔥 [Code] Remove prayer name dart class.
+- ➕ Added [font_awesome_flutter](https://pub.dev/packages/font_awesome_flutter) to replace most of material icons in app.
+- Changes in prayer email feedback template
+- Use `BouncingScrollPhysics` (like in iOS) in About page. _Saja nak kasi kepelbagaian design haha._
+
 <!-- TODO: Replace https://github.com/iqfareez/app_waktu_solat_malaysia with `..` -->
 
-Ver 1.13.87 - 17 February 2021 (VersionCode 41) - 40% rollout
+## [Ver `1.12.76-stable`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.12.76-stable%2B36) - 27 January 2021
 
-Prayer time zone now being done in app. This should fix the issue #28 where some location is wrongly detected. Thanks to geocoding plugin that made this approach possible. Known limitation is this approach is using free API provided by Google Play Services, might not work in some unsupported phone (e.g.: Huawei). (Previously, user location is sent to mpti906 API for getting JAKIM code.). Honorable mention to Mr. Aizal Manan who contribute ideas in fixing the issue.
-Prayer time data now fetched directly from e-solat JAKIM API. No more mpti906 API.
-🎉 Added Qibla compass feature. Thanks to flutter_qiblah and its example (I take most of the code from there hehe 👀)
-Bump compileSdkVerison and targetSdkVersion to 30 (better Android 11 support)
-Change naming convention to Malay nomenclature #45. However, notification name not effected (or the notification channel will be messed up).
-🔥 [Code] Remove prayer name dart class.
-➕ Added font_awesome_flutter to replace most of material icons.
-🔥 Remove debug kLastPrayerLocationApi (tk sure nama variable ni betul ke tak hahha) - but basically dah tak guna (point 1)
-Changes in prayer email feedback template
-Use BouncingScrollPhysics (like in iOS) in About page. Personally, I like this one compa
+- :zap: **Fixed app not responding** issue. No automatic notification scheduling when open app or changing theme. It will reschedule back after 3 days on app reopening. Issue [#31](../issues/31) solved.
+- Other notification improvements :bell::
+  - **Expandable** when needed, ability to reveal more location text without clipping. Issue [#34](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/34) solved.
+  - Notification gets its own **dedicated settings** :gear:. Including troubleshooting option if needed
+    - Added ability to **limit the notification scheduling**. By default, the app will schedule notification until the end of the month. This process is sacrificing performance. UI will feel slow and unresponsive. So, this option is to set the max number of notifications the app can schedule is up to **7 days**. Commit reference: [df47ffa](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/df47ffaa9b358016b0cbdd65f8163ac84224e379)
+    - Added force update notification kForceUpdateNotif in troubleshooting section. In case the user didn't receive any notification in app.
+- **Secret debug** setting/dialog changes :shushing_face::
+  - Added **developer mode** :computer:. Long press logo (2 times) on AboutPage to turn it on. (Inspired by _Telegram_ and _Android_)
+  - Added option to toggle **Verbose debug mode** on/off. Important information will be shown in toast messages.
+  - Added few more fields including last notification get scheduled in DateTime format.
+  - When developer mode is already enabled, dialog will shown in the first long press.
+- :gear: Categorized according to category. Added padding around heading.
+- :lipstick: Added space between URL and comma in feedback page, some apps will treat the comma is part of URL. Issue [#31](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/31). Reference commit [60c5e9c](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/af1fd4e1ecf11b6618b773890ef45c69cef41f71)
+- Replaced **toast**` Location updated and saved` response with **Snackbar**. (Interfered with some verbose debug features)
+- :mag: Fixed all imports. ~20 imports changed to relative path. Thanks to this [dart-import](https://marketplace.visualstudio.com/items?itemName=luanpotter.dart-import) extension. Commit reference [af1fd4e](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/af1fd4e1ecf11b6618b773890ef45c69cef41f71)
+- :mag: `ScaffoldMessenger.of(context)` to fix Scaffold showSnackBar deprecated.
+- :lipstick: Changed theme app **mockup images**. Firebase link changed. Using Pixel 3a device emulator is kinda cool.
+- :arrow_up: Bump [device_info](https://pub.dev/packages/device_info): ^1.0.0 package.
+- Added Firebase analytics to Android dependencies. Use for analytics purposes. We do not collect any personal data from the users. Commit reference [c8f8072](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/c8f80721115160bf375b8d1b285ca2b8a9c2c0e3)
+- :page_facing_up: Update **copyright** year. [#40](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/40)
+- Added [JAKIM e-solat](https://www.e-solat.gov.my/) link, accessible at Setting/About, the green banner. Clickable.
+- App title in `About` page changed to `MPT 2021` (yeaa happy new year to you too). Copyright text format also fixed.
+- Improved keyword grammatical mistakes in few, random `Setting` locations.
+- Correctly implements `Share the app`. Share functionality is now working. Accessible at - `Setting/About/Contribution and Support`. Commit reference [18a6a19#r46369728](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/18a6a19acbd2415954af5f51e8915d45acd042d9#r46369728)
+- :heavy_plus_sign: Added [flutter_web_browser](https://pub.dev/packages/flutter_web_browser). Some of the link now open in **custom tabs**, speedy and better experiences.
 
-Ver 1.12.76-stable - 27 January 2021 (VersionCode 36)
-
-[CRITICAL BUG FIXES] Fixed app not responding issue. No automatic scheduling when open app or changing theme. By default, it will reschedule back after 3 days on app reopening. Issue #31 solved.
-[NOTIFICATION] Notification gets its own dedicated settings. Including troubleshooting option if needed (Details below).
-[NOTIFICATION] Added ability to limit the notification scheduling. By default, the app will schedule notification until the end of the month. This process is quite heavy duty and cost some performance. This option is to set the max number of notifications the app can schedule is up to 7 days. Commit reference: df47ffa
-[NOTIFICATION] Added force update notification kForceUpdateNotif in troubleshooting section. In case the user didn't receive any notification in app.
-[NOTIFICATION] Expandable when needed, ability to reveal more location text without clipping. Issue #34 solved.
-[DEBUG SETTING] Added developer option mode. Long press logo on AboutPage to turn it on. (Idea from Telegram and Android OS)
-[DEBUG SETTING] Added option to toggle Verbose debug mode on/off on the fly. Note that this is different than developer option mode above.
-[DEBUG DIALOG] Added few more fields including kStoredLastUpdateNotif . It should return time of last notification get scheduled in DateTime format.
-[SETTING PAGE] Categorized according to category. Added padding around heading.
-[SECRET DEBUG DIALOG] When kIsDebugMode is true, dialog will appear after first long press.
-[FEEDBACK PAGE] Added space between URL and comma, some apps will treat the comma is part of URL (we don't want this ofc). Issue #31. Reference commit 60c5e9c
-No more toast Location updated and saved response (interfere with some verbose debug feature). Replaced with snackbar.
-[CODE] Run Fix all imports command in vscode. 20 files optimized. Thanks to this dart-import extension. Commit reference af1fd4e
-[CODE] ScaffoldMessenger.of(context) to fix Scaffold showSnackBar deprecated.
-Change theme app mockup images. Firebase link changed.
-Bump device_info: ^1.0.0 package.
-Added Firebase analytics to Android dependencies. Use for analytics purposes. We do not collect any personal data from the users. Commit reference c8f8072
-Update copyright year. #40
-Update new theme image. New image, new URL. Using Pixel 3a device emulator is kinda cool.
-Added JAKIM e-solat link, accessible at Setting/About, the green banner. Clickable.
-App title in About page changed to MPT 2021 (yeaa happy new year to you too). Copyright text format also fixed.
-Improved keyword grammatical mistakes in few, random Setting locations.
-Implements Share the app share functionality that I missed, and not even notice about it until now (This is embarrassing ngl). Accessible at Setting/About/Contribution and Support. Commit reference 18a6a19#r46369728
-Some of the link now open in custom tabs, offer speed and better experiences. Thanks to flutter_web_browser package.
+<!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.13.89-hotfix%2B42 -->
 
 Ver 1.11.55 - 2 December (VersionCode 30)
 
