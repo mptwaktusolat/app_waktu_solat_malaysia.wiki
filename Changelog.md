@@ -3,6 +3,17 @@ _**Q:** How this is difference to the one in [Releases](https://github.com/iqfar
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.2.5`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.2.5%2B81) - 11 October 2021
+
+- :arrow_up: Migrated **deprecated** [device_info](https://pub.dev/packages/device_info) and [package_info](https://pub.dev/packages/package_info) to **plus** version; [device_info_plus](https://pub.dev/packages/device_info_plus) and [package_info_plus](https://pub.dev/packages/package_info_plus) respectively.
+- :new: **Subtle red indicator** will be shown if latest version of the app is available.
+  - Location: **Menu** button on bottom navigation bar.
+  - Android <= 23 will no longer supported in the upcoming version.
+- :triangular_flag_on_post: Prayer table **time format** is now respecting setting. [#88](../issues/88)
+- :fire: Removed azan notification introduction dialog. _(That one introduced in ver [`2.0.0`](#ver-200---31-august-2021) back then)_
+- :scissors: Simplify devlog instagram URL
+- :lipstick: Minor UI changes divider in About Page.
+
 ## [Ver. `2.2.4-hotfix`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.2.4-hotfix%2B80) - 1 October 2021
 
 - 🐛 Fix `FormatException: Trying to read MMM from 01 Okt-2021 05:43:00 at position 3`. Date format from JAKIM is **not standard** so the app can't parse it. Issue [#86](../issues/86).
@@ -45,6 +56,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
   - Both types will use **different notification channel**. This is required to [satisfy](https://developer.android.com/training/notify-user/channels) requirement of Android 8.0+ and to maintain backward compatibility. (Syuruk will use same default notification channel regardless of the notification type)
   - Added option to **select preferred notification** in onboarding page.
   - Added option to change preferred notification type in **Notification Settings** page. (Required app restart to apply changes)
+  - Prompt existing user to change to azan notification.
 - 🔥 Remove **skip** button to skip page in Onboarding screen. (User can still swipe right)
 - Added summary text in notification for **Syuruk** and **Zohor** (for Jumaat).
 - Timestamp in notification is now showing the actual prayer time. (Not the time when the notification fired, because sometimes it get delayed). Closes [#71](../issues/71)
@@ -210,28 +222,28 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 - :zap: **Fixed app not responding** issue. No automatic notification scheduling when open app or changing theme. It will reschedule back after 3 days on app reopening. Issue [#31](../issues/31) solved.
 - Other notification improvements :bell::
-  - **Expandable** when needed, ability to reveal more location text without clipping. Issue [#34](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/34) solved.
+  - **Expandable** when needed, ability to reveal more location text without clipping. Issue [#34](../issues/34) solved.
   - Notification gets its own **dedicated settings** :gear:. Including troubleshooting option if needed
-    - Added ability to **limit the notification scheduling**. By default, the app will schedule notification until the end of the month. This process is sacrificing performance. UI will feel slow and unresponsive. So, this option is to set the max number of notifications the app can schedule is up to **7 days**. Commit reference: [df47ffa](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/df47ffaa9b358016b0cbdd65f8163ac84224e379)
+    - Added ability to **limit the notification scheduling**. By default, the app will schedule notification until the end of the month. This process is sacrificing performance. UI will feel slow and unresponsive. So, this option is to set the max number of notifications the app can schedule is up to **7 days**. Commit reference: [df47ffa](../commit/df47ffaa9b358016b0cbdd65f8163ac84224e379)
     - Added force update notification kForceUpdateNotif in troubleshooting section. In case the user didn't receive any notification in app.
 - **Secret debug** setting/dialog changes :shushing_face::
-  - Added **developer mode** :computer:. Long press logo (2 times) on AboutPage to turn it on. (Inspired by _Telegram_ and _Android_)
+  - Added **developer mode** :man*technologist:. Long press logo (2 times) on AboutPage to turn it on. (Inspired by \_Telegram* and _Android_)
   - Added option to toggle **Verbose debug mode** on/off. Important information will be shown in toast messages.
   - Added few more fields including last notification get scheduled in DateTime format.
   - When developer mode is already enabled, dialog will shown in the first long press.
 - :gear: Categorized according to category. Added padding around heading.
-- :lipstick: Added space between URL and comma in feedback page, some apps will treat the comma is part of URL. Issue [#31](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/31). Reference commit [60c5e9c](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/af1fd4e1ecf11b6618b773890ef45c69cef41f71)
-- Replaced **toast**` Location updated and saved` response with **Snackbar**. (Interfered with some verbose debug features)
-- :mag: Fixed all imports. ~20 imports changed to relative path. Thanks to this [dart-import](https://marketplace.visualstudio.com/items?itemName=luanpotter.dart-import) extension. Commit reference [af1fd4e](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/af1fd4e1ecf11b6618b773890ef45c69cef41f71)
+- :lipstick: Added space between URL and comma in feedback page, some apps will treat the comma is part of URL. Issue [#31](../issues/31). Reference commit [60c5e9c](../commit/af1fd4e1ecf11b6618b773890ef45c69cef41f71)
+- Replaced **toast** `Location updated and saved` response with **Snackbar**. (Interfered with some verbose debug features)
+- :mag: Fixed all imports. ~20 imports changed to relative path. Thanks to this [dart-import](https://marketplace.visualstudio.com/items?itemName=luanpotter.dart-import) extension. Commit reference [af1fd4e](../commit/af1fd4e1ecf11b6618b773890ef45c69cef41f71)
 - :mag: `ScaffoldMessenger.of(context)` to fix Scaffold showSnackBar deprecated.
 - :lipstick: Changed theme app **mockup images**. Firebase link changed. Using Pixel 3a device emulator is kinda cool.
 - :arrow_up: Bump [device_info](https://pub.dev/packages/device_info): ^1.0.0 package.
-- Added Firebase analytics to Android dependencies. Use for analytics purposes. We do not collect any personal data from the users. Commit reference [c8f8072](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/c8f80721115160bf375b8d1b285ca2b8a9c2c0e3)
-- :page_facing_up: Update **copyright** year. [#40](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/40)
+- Added Firebase analytics to Android dependencies. Use for analytics purposes. We do not collect any personal data from the users. Commit reference [c8f8072](../commit/c8f80721115160bf375b8d1b285ca2b8a9c2c0e3)
+- :page_facing_up: Update **copyright** year. [#40](../issues/40)
 - Added [JAKIM e-solat](https://www.e-solat.gov.my/) link, accessible at Setting/About, the green banner. Clickable.
 - App title in `About` page changed to `MPT 2021` (yeaa happy new year to you too). Copyright text format also fixed.
 - Improved keyword grammatical mistakes in few, random `Setting` locations.
-- Correctly implements `Share the app`. Share functionality is now working. Accessible at - `Setting/About/Contribution and Support`. Commit reference [18a6a19#r46369728](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/commit/18a6a19acbd2415954af5f51e8915d45acd042d9#r46369728)
+- Correctly implements `Share the app`. Share functionality is now working. Accessible at - `Setting/About/Contribution and Support`. Commit reference [18a6a19#r46369728](../commit/18a6a19acbd2415954af5f51e8915d45acd042d9#r46369728)
 - :heavy_plus_sign: Added [flutter_web_browser](https://pub.dev/packages/flutter_web_browser). Some of the link now open in **custom tabs**, speedy and better experiences.
 
 <!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.13.89-hotfix%2B42 -->
