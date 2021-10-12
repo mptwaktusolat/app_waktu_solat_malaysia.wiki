@@ -286,21 +286,23 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 <!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.10.49%2B22 -->
 
-Ver 1.1.40 (yes its typo🌚) - 20 October 2020 (VersionCode 19)
+## [Ver `1.1.40`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.1.40%2B19) - 20 October 2020
 
-Dedicated Settings page.
-Users are now able to change am/pm or 24-hour system.
-Menu sheet has been clean-up.
-Error message on failed to connect restored.
-New About Page.
+(yes, typo version number🌚)
 
-Ver 1.6.32-hotfix - 11 October 2020 (VersionCode 15)
+- :watch: Users are now able to change **12-hour** or **24-hour** system.
+- :broom: Cleaned up **menu** sheet.
+- :rewind: Restored error message when failed to connect.
+- :new: Dedicated **Settings** page.
+- :new: New **About Page**.
 
-MPT is now open sourced. It is licensed under GPL-3.0. (Since I'm started my new semester, I have limited time to maintain MPT) 🎉
-Fix error message on failed to get location bloc text doesn't adapt with the UI. Refer issue #18
-Clean-up feedback email template. Removed unwanted content. Refer issue #19
-Privacy Policy and Release Notes now opened as WebView.
-ThemePage is now made east to access through bottomAppBar.
+## [Ver `1.6.32-hotfix`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.6.32-hotfix%2B15) - 11 October 2020
+
+- MPT is now **open sourced** :tada:. It is licensed under [GPL-3.0](https://github.com/iqfareez/app_waktu_solat_malaysia/blob/master/LICENSE).
+- :wheelchair: Fixed some text are not readable during light/dark mode. Refer issue [#18](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/18)
+- :wastebasket: Cleaned up feedback email template. Removed unwanted content. Refer issue [#19](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/19)
+- **Privacy Policy** and **Release Notes** now open in app WebView.
+- Theme page shortcut in bottomAppBar.
 
 Ver 1.5.29 - 8 October 2020 (VersionCode 14)
 
