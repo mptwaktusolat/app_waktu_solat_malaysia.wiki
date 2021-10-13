@@ -364,66 +364,15 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Feedback screen now pop itself after send button is pressed.
 - BottomAppBar now pop itself after user tapped into Rate and review
 
-<!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.5.23-beta%2B12 -->
+## [Ver `1.0.0`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.0.0%2B6) - 5 September 2020
 
-Ver 1.0.0 - 5 September 2020 (VersionCode 6)
+- :tada: Initial **stable** release
 
-Updated and completed the UI and functionality of feedback page (Include updating design, backend code, navigation etc., uses email for sending feedback)
-Added open link functionality in required places (Open to default web browser).
-Added device_info dependencies (Use in Feedback Page).
+## 15 Jun 2020
 
-BETA
-Ver 1.0.0-beta.3.hotfix - 30 August 2020 (VersionCode 5)
+- :tada: [Initial commit](https://github.com/iqfareez/app_waktu_solat_malaysia/commit/ac0e29c004f6f3a0a6bcd75bc9eeef0be6e44846)
 
-Fixed issue #6 in the previous release
-Renamed changelogs history to Release notes in About Dialog
-Space between prayer timecards is now resize with screen size (dynamic vertical margin).
+\
+_Original changelog page: https://telegra.ph/MPT-Changelogs---Malaysia-Prayer-Time-Flutter-07-20_
 
-Ver 1.0.0-beta.3 - 30 August 2020 (VersionCode 4)
-
-App icon redesigned
-Splash colour changed to #16A085 (orange)
-Share FAB temporarily disabled
-Introduce Menu UI modalBottomSheet (Menu item: Rate app, Send feedback, about app)
-Added privacy policy and changelogs link.
-User selected location are now saved, and load when the app starts (Implemented get_storage)
-Added url_launcher dependency
-Introduce feedback page (Accessible via menu > Send Feedback)
-
-Old ➡ New
-
-Ver 1.0.0-beta.2 - 25 August 2020 (VersionCode 3)
-
-Added <uses-permission android:name="android.permission.VIBRATE"/> in Manifest - Vibrate feedback when user copy
-Cancelled some initial plan :( - lead to some UI changes
-Added day of the week, as well as Gregorian and Ummul Qura date
-Added bottomAppBar - includes Floating Action Button, and some demo icons.
-Changed fonts on some location
-SingleChildScrollView now wraps whole AppBody()
-Changed status bar and appbar colour to white (previosly black)
-Code refactors and cleanup
-Changed targetSdkVersion from 28 to 29 (Android 10) as required by Google.
-
-Ver 1.0.0-beta - 19 August 2020 (VersionCode 2)
-
-Ability to change location
-Minor UI tweaks
-Tap and hold prayer timecards to copy to clipboard
-Stopped converting EPOCH timestamp into human-readable time locally. Using API instead.
-
-ALPHA
-Ver 1.0.0-alpha - 24 July 2020 (VersionCode 1)
-
-Minimum Viable Product achieved. The basic functionality is implemented correctly. User can view five daily prayer time and that's it.
-
-MVP
-
-PRE-ALPHA
-15 Jun 2020
-
-Project repository created. My initial commit 🎉
-
-Timeline sorted from latest to oldest.
-
-_Original changelog page: https://telegra.ph/MPT-Changelogs---Malaysia-Prayer-Time-Flutter-07-20
-Permanently migrate to this wiki due to content limit._
+Permanently migrate to this wiki due to content limit.
