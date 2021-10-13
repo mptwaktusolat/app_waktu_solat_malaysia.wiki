@@ -206,7 +206,12 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver `1.13.87`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.13.87%2B41) - 17 February 2021
 
-- Prayer time zone is now **detected in app**. This should fix the issue [#28](../issues/28) where some location is wrongly detected. Thanks to [geocoding](https://pub.dev/packages/geocoding) plugin that made this approach possible. This plugin uses Google Play Service API, so, devices like Huawei might not support this approach. (Previously, user location is sent to `mpti906` API for getting JAKIM code.). Honorable mention to Mr. Aizal Manan who contribute ideas in fixing the issue.
+- :heavy_plus_sign: Added [geocoding](https://pub.dev/packages/geocoding).
+- Prayer time zone is now **detected in app**. This should fix the issue [#28](../issues/28) where some location is wrongly detected.
+  - Caveat: Geocoding plugin uses **Google Play Service API**, so, devices like Huawei may not be supported.
+  - Previously, user location is sent to `mpti906` API for getting JAKIM code. (Introduced in )
+  <!-- TODO letak link -->
+  - Honorable mention to Mr. Aizal Manan who contribute ideas in fixing this issue.
 - Prayer time data now fetched directly from [e-solat JAKIM](https://www.e-solat.gov.my/) API. No more [mpti906](https://mpt.i906.my/) API.
 - :tada: Added **Qibla compass** feature. Thanks to [flutter_qiblah](https://pub.dev/packages/flutter_qiblah) and its example (I take most of the code from there hehe 👀)
 - Bump `compileSdkVerison` and `targetSdkVersion` to **`30`** (Android 11 support)
@@ -304,32 +309,35 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - **Privacy Policy** and **Release Notes** now open in app WebView.
 - Theme page shortcut in bottomAppBar.
 
-Ver 1.5.29 - 8 October 2020 (VersionCode 14)
+## [Ver `1.5.29`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.5.29%2B14) - 8 October 2020
 
-Toast appears when user select Accept this location in ZoneChooser.
-Change string Location updated to Location updated and saved to tell user that their selected location will be preserved.
-In manual location list, currently selected location is now highlighted. This will help user to quickly know which location is currently selected.
-Fix some string grammar / capitalization mistake.
-Change splash screen icon to match with app icon.
-Simplify feedback page (Removed emoji reaction etc)
-Added Contribution page
-Code clean-up
-Depend get 3.12.1 package.
-Changed Subuh to Fajr and Zohor to Zuhr for more consistent language. (Prayer Time page | Share and Copy)
-No longer use restart widget, used streambuilder to refresh prayer time (Safer approach but make the code spaghettier)
-Dark theme implementation. Thanks to this article 🌚.
-Increase space between solatCard. Previously 500 was changed to 320 factors.
-Most of FlatButton is changed to TextButton widget. (Flutter 1.22 new widget)
-Added hint that MPT will become open sourced.
-Tap and hold the app icon in about dialog will.....
-Consistent in capitalization in bottomAppBar options.
-Refix the issue where user can't copy / share on the first run after installation. #17
+- :last_quarter_moon: Added **dark mode**. Thanks to this [article](https://medium.com/swlh/flutter-dynamic-themes-in-3-lines-c3b375f292e3).
+- :bug: Refix the issue where user can't copy / share on the first run after installation. [#17](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/17)
+- :heavy_plus_sign: Depend on [get](https://pub.dev/packages/get) package.
+- :lipstick: In manual location list, currently selected location is now **highlighted**. This will help user to quickly know which location is currently selected.
+- :lipstick: Simplify feedback page (Removed emoji reaction etc)
+- :lipstick: Increase space between solatCard. Previously 500 was changed to 320 factors.
+- :bento: Change splash screen icon to match with app icon.
+- :page_facing_up: Added **Contribution** page
+- :zap: No longer use restart widget, used streambuilder to refresh prayer time _(Safer approach but make the code spaghettier :spaghetti:)_
+- :truck: Most of FlatButton is changed to TextButton widget. _(Flutter 1.22 new widget)_
+- :bulb: Added hint that MPT will become open sourced.
+- :shushing_face: Added **secret debug dialog**. Tap and hold the app icon in about page will.....
+- :pencil2: Toast appears when user select `Accept this location` in ZoneChooser.
+- :pencil2: Change string `Location updated` to `Location updated and saved` to better tell user that their selected location will be preserved.
+- :pencil2: Fix some string grammar / capitalization mistake.
+- :pencil2: Changed `Subuh` to `Fajr` and `Zohor` to `Zuhr` for more consistent language. (Prayer Time page | Share and Copy)
+- :pencil2: Consistent in capitalization in bottomAppBar options.
+- :broom: Code clean-up
 
-Ver 1.3.15 - 29 September 2020 - (VersionCode 10)
+## [Ver `1.3.15`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.3.15%2B10) - 29 September 2020
 
-Added new feature: Set location can now defaulted to fetch from mpt1906 api to get location (jakim) code based on your location. You need to accept the permission when prompted. If it fails to get gps location, it will fall back to manual selection. Related: added geolocater package. Previously set location data might get deleted.
-Added flutter_spinkit to give some umph to the app. Implemented in GetPrayertime and ZonePicker screens.
-Code reformats, location data no longer fetched from JSON assets, used class instead.
+- :sparkles: Location can be set **based on your location** (GPS or network) - again, credit to [mpti906](https://mpt.i906.my/api.html) API.
+  - :heavy_plus_sign: Added [geolocator](https://pub.dev/packages/geolocator)
+  - You need to **accept the permission** when prompted. If it fails to get gps location, it will fall back to manual selection.
+  - Previously set location data may get deleted.
+- :heavy_plus_sign: Added [flutter_spinkit](https://pub.dev/packages/flutter_spinkit) - nice looking loading indicators - Implemented in GetPrayertime and ZonePicker screens.
+- :man_technologist: Code reformats, location data no longer fetched from JSON assets, used class instead.
 
 Ver 1.2.11 - 21 September 2020 (VersionCode 9)
 
