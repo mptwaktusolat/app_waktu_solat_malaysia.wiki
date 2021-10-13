@@ -142,7 +142,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :art: Update **MPT theme** image. [031fd12](../commit/031fd1246da42970c04d614880e0464b60b5d49a)
 - :fire: Remove extra space in ZoneChooser error dialog. [9bc1fb1](../commit/9bc1fb16a32fdb87c6bdf483457b5baab61f850f)
 - Snackbar after location has been selected is reduced to `1500`ms. [29147d2](../commit/29147d24f92af69a922c33626734c45904234bee)
-  :art: Reorder About Page list items. Also, added some `padding` to copyright information. [de6adad](../commit/de6adad77874447507f7762cc16ed421917370ac)
+- :art: Reorder About Page list items. Also, added some `padding` to copyright information. [de6adad](../commit/de6adad77874447507f7762cc16ed421917370ac)
 - Adding back location **position** in debug dialog. Also included in Send Feedback metadata.
 - Add more **debug toast** where it is necessary.
 - :fire: Remove [get](https://pub.dev/packages/get) and [rxdart](https://pub.dev/packages/rxdart) from `pubspec.yaml` (but these packages are still used by some other dependencies)
@@ -209,8 +209,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :heavy_plus_sign: Added [geocoding](https://pub.dev/packages/geocoding).
 - Prayer time zone is now **detected in app**. This should fix the issue [#28](../issues/28) where some location is wrongly detected.
   - Caveat: Geocoding plugin uses **Google Play Service API**, so, devices like Huawei may not be supported.
-  - Previously, user location is sent to `mpti906` API for getting JAKIM code. (Introduced in )
-  <!-- TODO letak link -->
+  - Previously, user location is sent to `mpti906` API for getting JAKIM code. _(Introduced in ver. [`1.3.15`](#ver-1315---29-september-2020))_
   - Honorable mention to Mr. Aizal Manan who contribute ideas in fixing this issue.
 - Prayer time data now fetched directly from [e-solat JAKIM](https://www.e-solat.gov.my/) API. No more [mpti906](https://mpt.i906.my/) API.
 - :tada: Added **Qibla compass** feature. Thanks to [flutter_qiblah](https://pub.dev/packages/flutter_qiblah) and its example (I take most of the code from there hehe 👀)
@@ -339,29 +338,33 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :heavy_plus_sign: Added [flutter_spinkit](https://pub.dev/packages/flutter_spinkit) - nice looking loading indicators - Implemented in GetPrayertime and ZonePicker screens.
 - :man_technologist: Code reformats, location data no longer fetched from JSON assets, used class instead.
 
-Ver 1.2.11 - 21 September 2020 (VersionCode 9)
+## [Ver `1.2.11`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.2.11%2B9) - 21 September 2020
 
-Fixed issue #14: Current API (https://api.azanpro.com/) out of date from JAKIM, some location shows wrong prayer time. Changed API provider to http://waktusolatapp.com/api/v2/
-Added two new permissions in manifest: android.permission.ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION (to be used later)
-Removed unused permission: android.permission.VIBRATE
-Changed toast response when copy timetable from Copied to Timetable copied.
-Change material app title to My Prayer Time(more short), this should reflect on Recent Action (Android)
-Swap Kuala Lumpur, Putrajaya string in location chooser.
+- :alien: Fixed issue [#14](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/14): Current API, [AzanPro](https://api.azanpro.com), is out of date from JAKIM and some location shows wrong prayer time. Changed API provider to [WaktuSolat](http://waktusolatapp.com/api/v2/) API.
+- :passport_control: Added two new permissions in manifest: `ACCESS_FINE_LOCATION` and `ACCESS_COARSE_LOCATION` (to be used later)
+- :wastebasket: Removed unused permission: `VIBRATE`
+- :pencil2: Changed toast response when copy timetable from Copied to Timetable copied.
+- :pencil2: Change material app title to `My Prayer Time` (more short), this should reflect on Recent Action (Android)
+- :pencil2: Swap `Kuala Lumpur, Putrajaya` string in location chooser.
 
-Ver 1.2.7 - 16 September 2020 (VersionCode 8)
+## [Ver `1.2.7`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.2.7%2B8) - 16 September 2020
 
-Added share functionality (with share plugin). End-docked to bottomAppBar. Floating Action Button
-Added copy the whole timetable functionality. Beside menu icon. Basically, copy and share message is the same content.
-TextAlignment and TextStyle in About Dialog.
+- :heavy_plus_sign: Added [share](https://pub.dev/packages/share)
+  - **Share** prayer timetable.
+  - FAB end-docked to bottomAppBar.
+- Added **copy** the whole timetable functionality. Beside menu icon. Basically, copy and share message is the same content.
+- TextAlignment and TextStyle in About Dialog.
 
-Ver 1.0.6 - 8 September 2020 (VersionCode 7)
+## [Ver `1.0.6`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.0.6%2B7) - 8 September 2020
 
-Concatenated word Version with version number in About Dialog.
-Removed word BETA on the AppBar
-Feedback screen now pop itself after send button is pressed.
-BottomAppBar now pop itself after user tapped into Rate and review
-Rate App has been changed to Rate and review.
-Added string Prayer time data provided by JAKIM in AboutDialog.
+- :pencil2: Concatenated word `Version` with version number in About Dialog.
+- :pencil2: Removed word `BETA` on the AppBar
+- :pencil2: `Rate App` has been changed to `Rate and Review`.
+- :pencil2: Added string `Prayer time data provided by JAKIM` in AboutDialog.
+- Feedback screen now pop itself after send button is pressed.
+- BottomAppBar now pop itself after user tapped into Rate and review
+
+<!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.5.23-beta%2B12 -->
 
 Ver 1.0.0 - 5 September 2020 (VersionCode 6)
 
