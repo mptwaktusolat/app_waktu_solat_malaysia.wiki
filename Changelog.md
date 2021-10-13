@@ -1,9 +1,9 @@
-_**Q:** How this is difference to the one in [Releases](https://github.com/iqfareez/app_waktu_solat_malaysia/releases) page?
+_**Q:** How this is difference to the one in [Releases](../releases) page?
 **A:** This one excludes the pre-releases changelog. IOW, this changelog page is what the end-user would cares about._
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## [Ver. `2.2.5`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.2.5%2B81) - 11 October 2021
+## [Ver. `2.2.5`](../releases/tag/2.2.5%2B81) - 11 October 2021
 
 - :arrow_up: Migrated **deprecated** [device_info](https://pub.dev/packages/device_info) and [package_info](https://pub.dev/packages/package_info) to **plus** version; [device_info_plus](https://pub.dev/packages/device_info_plus) and [package_info_plus](https://pub.dev/packages/package_info_plus) respectively.
 - :new: **Subtle red indicator** will be shown if latest version of the app is available.
@@ -14,25 +14,25 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :scissors: Simplify devlog instagram URL
 - :lipstick: Minor UI changes divider in About Page.
 
-## [Ver. `2.2.4-hotfix`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.2.4-hotfix%2B80) - 1 October 2021
+## [Ver. `2.2.4-hotfix`](../releases/tag/2.2.4-hotfix%2B80) - 1 October 2021
 
 - :bug: Fix `FormatException: Trying to read MMM from 01 Okt-2021 05:43:00 at position 3`. Date format from JAKIM is **not standard** so the app can't parse it. Issue [#86](../issues/86).
 - :pencil2: Update changelog link in About Page.
 
-## [Ver. `2.2.3`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.2.3%2B79) - 28 September 2021
+## [Ver. `2.2.3`](../releases/tag/2.2.3%2B79) - 28 September 2021
 
 - : Fixed time from API is being **wrongly parsed** as 12-Hour system (supposedly 24-Hour system), causing wrong time shown for some zones _(eg: Zohor time in Sabah)_. Issue [#85](../issues/85). Thank you, anonymous user for alerting me about this issue. (Yes, this is repeated issue similar to [this](#ver-11389-hotfix---19-february-2021) update back then :man_facepalming:)
 - :lipstick: Minor UI change manual location chooser - cleaner header textstyle.
 - :alembic: Temporary disable `Salam Jumaat` wish (`summary`) in notification. Issue [#81](../issues/81).
 
-## [Ver `2.2.2`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.2.2%2B78) - 22 September 2021
+## [Ver `2.2.2`](../releases/tag/2.2.2%2B78) - 22 September 2021
 
 - :pencil2: Some improvement in **prayer time timetable**:
   - Fixed a **typo**: ~~Imsak~~ Syuruk. [#80](../issues/80).
   - Added **other prayer times** (Imsak & Dhuha)
   - Smaller gaps in between Column, so user wont have to scroll to far.
   - Added tooltip to some column headers.
-- 👽 **API Migration** from mpti906 to JAKIM e-solat API. Fixed [#83](../issues/81). A part of [#82](../pull/82). [Why?](https://github.com/iqfareez/app_waktu_solat_malaysia/pull/82#issuecomment-927835374)
+- 👽 **API Migration** from mpti906 to JAKIM e-solat API. Fixed [#83](../issues/81). A part of [#82](../pull/82). [Why?](../pull/82#issuecomment-927835374)
 - :building_construction: Added [backup API](https://mpt-backup-api.herokuapp.com/) if Jakim's server is down.
 - :art: Using [grouped_list](https://pub.dev/packages/grouped_list) in manual location chooser. List is now grouped by their negeri, with a minor UI change for better indication that the zone is currently selected.
 - :truck: Changed the way how app is saving zone to device. Previously saving location using their index (`int`), but it will face problem if later JAKIM want to change their zone (add/remove). So now it will save the Jakim Code (`String`) itself. Your saved data will be migrated automatically.
@@ -42,14 +42,14 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :arrow_up: Upgrade some dependencies
 - :coffin: Other code cleanups, incl. purging unused reference, code & constants.
 
-## [Ver `2.1.0`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.1.0%2B72) - 2 September 2021
+## [Ver `2.1.0`](../releases/tag/2.1.0%2B72) - 2 September 2021
 
 - :bug: Fix wrong zone for some **Sarawak** district - Fix wrong mapping from JAKIM code to mpti906 location code that resulting in fetching the wrong prayer time. Affected user may need to change to other location and change back to your actual location to clear up the cache. (Thanks to some users for reporting this issue)
 - 🚑 Fixed **jankiness issue** after ads is loaded. Replaces the official `google_mobile_ads` package with [@atrope](https://github.com/atrope)'s [fork](https://github.com/SuaMusica/googleads-mobile-flutter).
 - ♿ Adjust link text colour contrast to **improve readability** in About page.
 - :arrow_up: Upgrade 19+ dependencies.
 
-## [Ver `2.0.0`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.0.0%2B71) - 31 August 2021
+## [Ver `2.0.0`](../releases/tag/2.0.0%2B71) - 31 August 2021
 
 - 🚛 Migrate Flutter project to [**null safety**](https://dart.dev/null-safety).
 - :sparkles: Added **azan notification**. Now there are two types of notification, default sound and azan. Existing user will be asked if they want to try. Source: https://soundcloud.com/alafasy/sets/athan. Closed [#39](../issues/39):
@@ -61,7 +61,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Added summary text in notification for **Syuruk** and **Zohor** (for Jumaat).
 - Timestamp in notification is now showing the actual prayer time. (Not the time when the notification fired, because sometimes it get delayed). Closes [#71](../issues/71)
 - :heavy_plus_sign: Added [flutter_restart](https://pub.dev/packages/flutter_restart) - Easy restart the app natively.
-- Update [**Privacy Policy**](https://github.com/iqfareez/app_waktu_solat_malaysia/wiki/Privacy-Policy).
+- Update [**Privacy Policy**](../wiki/Privacy-Policy).
 - Resizes image assets (smaller).
 - :zap: Reduce **snackbar** time and simplify text (for Location Chooser).
 - :fire: Remove old **hijri offset** setting.
@@ -71,7 +71,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Code cleanup (a lot...)
 - and (probably) more not documented.
 
-## [Ver `1.26.143`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.26.143%2B66) - 5 August 2021
+## [Ver `1.26.143`](../releases/tag/1.26.143%2B66) - 5 August 2021
 
 - :heavy_plus_sign: Added [google_mobile_ads](https://pub.dev/packages/google_mobile_ads). Unobtrusive ad is now showing on the main page. Alert me if inappropriate ads is showing.
 - :heavy_plus_sign: [firebase_remote_config](https://pub.dev/packages/firebase_remote_config). Hijri offset data now fetched from the server (controlled by me so remind me if I forgot to update, allow up to 8 hours for the changes fully propagates), removed manual adjustment setting. Issue [#54](../issues/54).
@@ -108,9 +108,9 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
   - `FlutterLocalNotificationsPlugin()` instance no longer referenced from the `main.dart`. Commit [555593c](../commit/555593c6caee32db693a11d30f4d3fc985cc2039).
   - Renamed file `cachedPrayerData.dart` to `temp_prayer_data.dart` and probably more that I forgot to take note.
 - Changed `SizedBox` to `Padding` widget in app icon (AboutPage) so that the loading indicator will not be clipped & overflowed.
-- Updated [Privacy Policy](https://github.com/iqfareez/app_waktu_solat_malaysia/wiki/Privacy-Policy).
+- Updated [Privacy Policy](../wiki/Privacy-Policy).
 
-## [Ver `1.20.127`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.20.127%2B59) - 4 July 2021
+## [Ver `1.20.127`](../releases/tag/1.20.127%2B59) - 4 July 2021
 
 - Updated **Share the app** message in **Contribution page** which now includes both [Play Store link](http://bit.ly/MPTdl) and [web app link](http://waktusolat.web.app/).
 - :art: Rounded corner **app icon** in About page.
@@ -124,7 +124,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Smaller loading indicator in About Page (10px less than the icon). Commit ref [d77e4ae](../commit/d77e4ae48725ca3babb823ce84e0201105770d0c)
 - :arrow_up: Upgrade dependencies.
 
-## [Ver `1.20.120`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.20.120%2B56) - 30 May 2021
+## [Ver `1.20.120`](../releases/tag/1.20.120%2B56) - 30 May 2021
 
 - :sparkles: Introducing **Onboarding screen**. This screen is shown when user open the app for the first time to setup few settings in app. User can 1) Set **location** and 2) Set **preferred theme**. Assets are from [BAM Free 3D Illustration Kit](https://www.uistore.design/items/bam-free-3d-illustration-kit/). Package used: [introduction_screen](https://pub.dev/packages/introduction_screen). Closes [#62](../issues/62).
 - Removed **Retry** button when get location throw an error. Side effect of `FutureBuilder` implementation.
@@ -157,7 +157,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Added `more apps by me` link in AboutPage.dart.
 - Restructured text in AboutPage.dart; Added link to e-solat [Jakim page](https://www.e-solat.gov.my/) and [MPTi906 API](https://mpt.i906.my/api.html) website.
 
-## [Ver `1.18.98`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.18.98%2B51) - 13 April 2021 (
+## [Ver `1.18.98`](../releases/tag/1.18.98%2B51) - 13 April 2021 (
 
 - :adhesive_bandage: Temp fix for offsetted **hijri date** [#54](../issues/54), I just change the assignation for G`etStorage()` when app started. This will affect only for new installs, where `GetStorage()` object not existed yet, existing user will need to adjust the hijri date manually. Guide to change offset date can be find [here](http://bit.ly/mpthijrioffset).
   Change colour for some elements.
@@ -165,7 +165,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Change response text after submit feedback.
 - **Share/Copy** timetable now respect the offset-ed hijri day.
 
-## [Ver `1.18.97`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.18.98%2B51) - 28 March 2021
+## [Ver `1.18.97`](../releases/tag/1.18.98%2B51) - 28 March 2021
 
 - **Flutter** 2.0
 - Added `Scrollbar` to the location lists.
@@ -178,7 +178,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - [CODE] Enable `multidex` (Android)
 - :fire: Code cleanup & minor UI fix.
 
-## [Ver `1.15.94`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.15.93%2B46) - 28 February 2021
+## [Ver `1.15.94`](../releases/tag/1.15.93%2B46) - 28 February 2021
 
 - :sparkles: Introduced **Share to WhatsApp** option. The texts will be formatted beautifully (**bold**, _italic_ etc.) Default setting can be changed in Setting page. So, there are three options of sharing now. **1- Ask, 2- Plain Text, 3-WhatsApp**.
 - :sparkles: **Adjustable prayer time text** sizes. Defaulted to size **14**. Minimum is **12** and can go up to **22**. Issue [#8](../issues/8).
@@ -193,7 +193,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - [CODE] Upgrade f[lutter_local_notification](https://pub.dev/packages/flutter_local_notifications) to `4.0.1`, it has breaking changes. Looking at the [changelog](https://pub.dev/packages/flutter_local_notifications/changelog#400), I hoping there is some increase in notification scheduler performance.
 - Others (may) not documented.
 
-## [Ver `1.13.91-hotfix2`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.13.91-hotfix2%2B43) - 19 February 2021
+## [Ver `1.13.91-hotfix2`](../releases/tag/1.13.91-hotfix2%2B43) - 19 February 2021
 
 - :globe_with_meridians: Custom fork [hijri](https://github.com/iqfareez/hijri_date) packages to make it more Malaysian friendly ([Huh?](../releases/tag/1.13.91-hotfix2%2B43#:~:text=so%20that%20tak%20guna%20sgt%20istilah%20mcm%20arabic%20tu)). Thanks to Aqil Mohd for the idea.
 - :rewind: Reverted to the **good old** [**mpti906**](https://mpt.i906.my/api/prayer/sgr-1) API (yes again hahaha), no longer use [JAKIM](https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=month&zone=SGR01) API because very often downtime and affected the user experience. Thanks to Aqil Mohd again.
@@ -204,7 +204,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Fixed **time conversion** conflict when converting 12:00 to epoch, and later affected UI view. It supposed to be converted to 12pm but it was converted to 12am (hshshhs :joy:). Closes [#49](../issues/49). Thanks to [butitik](https://github.com/butitik).
 - Change notification **naming convention** to Malay to make it consistent with the UI, however channel name not (yet) effected. Related to [#45](../issues/45). Thanks to Aqil Mohd.
 
-## [Ver `1.13.87`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.13.87%2B41) - 17 February 2021
+## [Ver `1.13.87`](../releases/tag/1.13.87%2B41) - 17 February 2021
 
 - :heavy_plus_sign: Added [geocoding](https://pub.dev/packages/geocoding).
 - Prayer time zone is now **detected in app**. This should fix the issue [#28](../issues/28) where some location is wrongly detected.
@@ -220,9 +220,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Changes in prayer email feedback template
 - Use `BouncingScrollPhysics` (like in iOS) in About page. _Saja nak kasi kepelbagaian design haha._
 
-<!-- TODO: Replace https://github.com/iqfareez/app_waktu_solat_malaysia with `..` -->
-
-## [Ver `1.12.76-stable`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.12.76-stable%2B36) - 27 January 2021
+## [Ver `1.12.76-stable`](../releases/tag/1.12.76-stable%2B36) - 27 January 2021
 
 - :zap: **Fixed app not responding** issue. No automatic notification scheduling when open app or changing theme. It will reschedule back after 3 days on app reopening. Issue [#31](../issues/31) solved.
 - Other notification improvements :bell::
@@ -250,33 +248,33 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Correctly implements `Share the app`. Share functionality is now working. Accessible at - `Setting/About/Contribution and Support`. Commit reference [18a6a19#r46369728](../commit/18a6a19acbd2415954af5f51e8915d45acd042d9#r46369728)
 - :heavy_plus_sign: Added [flutter_web_browser](https://pub.dev/packages/flutter_web_browser). Some of the link now open in **custom tabs**, speedy and better experiences.
 
-## [Ver `1.11.55`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.11.55%2B30) - 2 December
+## [Ver `1.11.55`](../releases/tag/1.11.55%2B30) - 2 December
 
 - :zap: Daily notification now **run isolated** from the main thread. This made possible by [isolate_handler](https://pub.dev/packages/isolate_handler) plugin, and also this [gist](https://gist.github.com/taciomedeiros/50472cf94c742befba720853e9d598b6). [#31](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/31)
   - However, there still a few noticeable slowdowns but it not as severe as the previous release (except when you change theme). Users at least can now change settings (am/pm or show other prayer time) without triggering the notification scheduler again.
 - :bell: App will remind users at **00:05 on the first day of the month** to open the app for scheduling notification. _(As the API only provide prayer data for the current month, notification scheduling for the next month can't be done.)_
 
-## Ver [`1.11.53-hotfix`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.11.53-hotfix) & [`1.11.53-hotfix.2`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.11.53-hotfix.2%2B28) - 30 November
+## Ver [`1.11.53-hotfix`](../releases/tag/1.11.53-hotfix) & [`1.11.53-hotfix.2`](../releases/tag/1.11.53-hotfix.2%2B28) - 30 November
 
 - :bug: Fix notification behavior where it will create new channel for every time the app show notification. [See screenshot](https://user-images.githubusercontent.com/60868965/100547159-2c0ae600-32a0-11eb-8a53-f1685e0ef6f6.jpg).
   - If your notification setting is quite mess, it is suggested to uninstall MPT and then reinstall back.
 - :pencil2: Fix **grammatical error** in notification. _(Yes, small things does matter)_
 
-## [Ver `1.11.53`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.11.53%2B26) - 29 November
+## [Ver `1.11.53`](../releases/tag/1.11.53%2B26) - 29 November
 
-- :sparkles: Notification reminder is now available for Fajr, Syuruk, Zuhr, Asr, Maghrib, Isya', feature request [#25](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/25). See also: [caveats](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.11.53%2B26#:~:text=page%20email%20template.-,Caveats,-%3A).
+- :sparkles: Notification reminder is now available for Fajr, Syuruk, Zuhr, Asr, Maghrib, Isya', feature request [#25](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/25). See also: [caveats](../releases/tag/1.11.53%2B26#:~:text=page%20email%20template.-,Caveats,-%3A).
 - Changed GitHub username link (@fareezMaple -> @iqfareez) [#27](https://github.com/iqfareez/App-Waktu-Solat-Malaysia/issues/27)
 - :heavy_plus_sign: Added [rxdart](https://pub.dev/packages/rxdart), [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications).
 - Modify donation option the `Donation and Support`.
 - Added more entries to secret debug dialog.
 - Also added two new entries to `feedback` page email template.
 
-## [Ver `1.10.51-hotfix`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.10.51-hotfix) - 18 November
+## [Ver `1.10.51-hotfix`](../releases/tag/1.10.51-hotfix) - 18 November
 
-- :pencil2: Fixed issue where **Labuan** (`WLY 02`) maps to wrong location code. Issue [#26](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/26). Commit ref [1d2414c](https://github.com/iqfareez/app_waktu_solat_malaysia/commit/1d2414ca82bec20d397897bbd7253373a9016ee4)
-- `Show other prayer time` ListTile's is now tappable. Switch can be triggered by tapping on ListTile. Commit ref [058a3f3](https://github.com/iqfareez/app_waktu_solat_malaysia/commit/058a3f35564302a6ebf91261ec528102c46d2970)
+- :pencil2: Fixed issue where **Labuan** (`WLY 02`) maps to wrong location code. Issue [#26](../issues/26). Commit ref [1d2414c](../commit/1d2414ca82bec20d397897bbd7253373a9016ee4)
+- `Show other prayer time` ListTile's is now tappable. Switch can be triggered by tapping on ListTile. Commit ref [058a3f3](../commit/058a3f35564302a6ebf91261ec528102c46d2970)
 
-## [Ver `1.10.49`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.10.49%2B22) - 12 November
+## [Ver `1.10.49`](../releases/tag/1.10.49%2B22) - 12 November
 
 - :new: Added **Imsak**, **Syuruk** and **Dhuha** time - _(Imsak is 10 min before Fajr, Dhuha is 28 min after syuruk)_. Users need to enable them manually in setting).
 - :lock: Security improvement. API call now using **`https`** protocol. Thanks to https://mpt.i906.my/ API. Besides, the app no longer use `android:usesCleartextTraffic="true"` flag in Android Manifest.
@@ -288,9 +286,9 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :arrow_up: Update some dependencies.
 - :wastebasket: Code clean-up _(Delete unused file from the older API implementation etc.)_
 
-<!-- https://github.com/iqfareez/app_waktu_solat_malaysia/releases?after=1.10.49%2B22 -->
+<!-- ../releases?after=1.10.49%2B22 -->
 
-## [Ver `1.1.40`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.1.40%2B19) - 20 October 2020
+## [Ver `1.1.40`](../releases/tag/1.1.40%2B19) - 20 October 2020
 
 (yes, typo version number🌚)
 
@@ -300,18 +298,18 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :new: Dedicated **Settings** page.
 - :new: New **About Page**.
 
-## [Ver `1.6.32-hotfix`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.6.32-hotfix%2B15) - 11 October 2020
+## [Ver `1.6.32-hotfix`](../releases/tag/1.6.32-hotfix%2B15) - 11 October 2020
 
-- MPT is now **open sourced** :tada:. It is licensed under [GPL-3.0](https://github.com/iqfareez/app_waktu_solat_malaysia/blob/master/LICENSE).
-- :wheelchair: Fixed some text are not readable during light/dark mode. Refer issue [#18](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/18)
-- :wastebasket: Cleaned up feedback email template. Removed unwanted content. Refer issue [#19](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/19)
+- MPT is now **open sourced** :tada:. It is licensed under [GPL-3.0](../blob/master/LICENSE).
+- :wheelchair: Fixed some text are not readable during light/dark mode. Refer issue [#18](../issues/18)
+- :wastebasket: Cleaned up feedback email template. Removed unwanted content. Refer issue [#19](../issues/19)
 - **Privacy Policy** and **Release Notes** now open in app WebView.
 - Theme page shortcut in bottomAppBar.
 
-## [Ver `1.5.29`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.5.29%2B14) - 8 October 2020
+## [Ver `1.5.29`](../releases/tag/1.5.29%2B14) - 8 October 2020
 
 - :last_quarter_moon: Added **dark mode**. Thanks to this [article](https://medium.com/swlh/flutter-dynamic-themes-in-3-lines-c3b375f292e3).
-- :bug: Refix the issue where user can't copy / share on the first run after installation. [#17](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/17)
+- :bug: Refix the issue where user can't copy / share on the first run after installation. [#17](../issues/17)
 - :heavy_plus_sign: Depend on [get](https://pub.dev/packages/get) package.
 - :lipstick: In manual location list, currently selected location is now **highlighted**. This will help user to quickly know which location is currently selected.
 - :lipstick: Simplify feedback page (Removed emoji reaction etc)
@@ -329,7 +327,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :pencil2: Consistent in capitalization in bottomAppBar options.
 - :broom: Code clean-up
 
-## [Ver `1.3.15`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.3.15%2B10) - 29 September 2020
+## [Ver `1.3.15`](../releases/tag/1.3.15%2B10) - 29 September 2020
 
 - :sparkles: Location can be set **based on your location** (GPS or network) - again, credit to [mpti906](https://mpt.i906.my/api.html) API.
   - :heavy_plus_sign: Added [geolocator](https://pub.dev/packages/geolocator)
@@ -338,16 +336,16 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :heavy_plus_sign: Added [flutter_spinkit](https://pub.dev/packages/flutter_spinkit) - nice looking loading indicators - Implemented in GetPrayertime and ZonePicker screens.
 - :man_technologist: Code reformats, location data no longer fetched from JSON assets, used class instead.
 
-## [Ver `1.2.11`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.2.11%2B9) - 21 September 2020
+## [Ver `1.2.11`](../releases/tag/1.2.11%2B9) - 21 September 2020
 
-- :alien: Fixed issue [#14](https://github.com/fareezMaple/App-Waktu-Solat-Malaysia/issues/14): Current API, [AzanPro](https://api.azanpro.com), is out of date from JAKIM and some location shows wrong prayer time. Changed API provider to [WaktuSolat](http://waktusolatapp.com/api/v2/) API.
+- :alien: Fixed issue [#14](../issues/14): Current API, [AzanPro](https://api.azanpro.com), is out of date from JAKIM and some location shows wrong prayer time. Changed API provider to [WaktuSolat](http://waktusolatapp.com/api/v2/) API.
 - :passport_control: Added two new permissions in manifest: `ACCESS_FINE_LOCATION` and `ACCESS_COARSE_LOCATION` (to be used later)
 - :wastebasket: Removed unused permission: `VIBRATE`
 - :pencil2: Changed toast response when copy timetable from Copied to Timetable copied.
 - :pencil2: Change material app title to `My Prayer Time` (more short), this should reflect on Recent Action (Android)
 - :pencil2: Swap `Kuala Lumpur, Putrajaya` string in location chooser.
 
-## [Ver `1.2.7`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.2.7%2B8) - 16 September 2020
+## [Ver `1.2.7`](../releases/tag/1.2.7%2B8) - 16 September 2020
 
 - :heavy_plus_sign: Added [share](https://pub.dev/packages/share)
   - **Share** prayer timetable.
@@ -355,7 +353,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Added **copy** the whole timetable functionality. Beside menu icon. Basically, copy and share message is the same content.
 - TextAlignment and TextStyle in About Dialog.
 
-## [Ver `1.0.6`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.0.6%2B7) - 8 September 2020
+## [Ver `1.0.6`](../releases/tag/1.0.6%2B7) - 8 September 2020
 
 - :pencil2: Concatenated word `Version` with version number in About Dialog.
 - :pencil2: Removed word `BETA` on the AppBar
@@ -364,13 +362,13 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Feedback screen now pop itself after send button is pressed.
 - BottomAppBar now pop itself after user tapped into Rate and review
 
-## [Ver `1.0.0`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/1.0.0%2B6) - 5 September 2020
+## [Ver `1.0.0`](../releases/tag/1.0.0%2B6) - 5 September 2020
 
 - :tada: Initial **stable** release
 
 ## 15 Jun 2020
 
-- :tada: [Initial commit](https://github.com/iqfareez/app_waktu_solat_malaysia/commit/ac0e29c004f6f3a0a6bcd75bc9eeef0be6e44846)
+- :tada: [Initial commit](../commit/ac0e29c004f6f3a0a6bcd75bc9eeef0be6e44846)
 
 \
 _Original changelog page: https://telegra.ph/MPT-Changelogs---Malaysia-Prayer-Time-Flutter-07-20_
