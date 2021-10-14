@@ -60,7 +60,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :fire: Remove **skip** button to skip page in Onboarding screen. (User can still swipe right)
 - Added summary text in notification for **Syuruk** and **Zohor** (for Jumaat).
 - Timestamp in notification is now showing the actual prayer time. (Not the time when the notification fired, because sometimes it get delayed). Closes [#71](../issues/71)
-- :heavy_plus_sign: Added [flutter_restart](https://pub.dev/packages/flutter_restart) - Easy restart the app natively.
+- :heavy_plus_sign: Added [flutter_restart](https://pub.dev/packages/flutter_restart) - To easily restart the app natively.
 - Update [**Privacy Policy**](../wiki/Privacy-Policy).
 - Resizes image assets (smaller).
 - :zap: Reduce **snackbar** time and simplify text (for Location Chooser).
@@ -77,7 +77,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :heavy_plus_sign: [firebase_remote_config](https://pub.dev/packages/firebase_remote_config). Hijri offset data now fetched from the server (controlled by me so remind me if I forgot to update, allow up to 8 hours for the changes fully propagates), removed manual adjustment setting. Issue [#54](../issues/54).
 - :heavy_plus_sign: [in_app_review](https://pub.dev/packages/in_app_review). In App Review window will show after app launch count is equal to 10. Hoping to receive positive or constructive criticism after this.
 - :heavy_plus_sign: [flutter_lints](https://pub.dev/packages/flutter_lints). Applied coding best practices followed with code cleanup, and refactoring.
-- :sparkles: New **Monthly Prayer Table**, featuring beautiful [IIUM SHAS Mosque](https://i2.wp.com/news.iium.edu.my/wp-content/uploads/2017/06/10982272836_29abebc100_b.jpg?ssl=1) 🕌:heart:. [#55](../issues/55)
+- :sparkles: New **Monthly Prayer Table**, featuring beautiful [IIUM SHAS Mosque](https://i2.wp.com/news.iium.edu.my/wp-content/uploads/2017/06/10982272836_29abebc100_b.jpg?ssl=1) :mosque::heart:. [#55](../issues/55)
 - Added **offline cache support**. By default, if criteria are met (same location, same month & same year), prayer data will load data from storage (if available) instead fetching from the API.
 - :zap: MPTI906 new dart **model**. (https://jsontodart.zariman.dev is quite nice tool)
 - :zap: Better error messages for `ZoneChooser` and `GetPrayerTime`.
