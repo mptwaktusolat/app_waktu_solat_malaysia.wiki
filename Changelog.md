@@ -159,7 +159,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver `1.18.98`](../releases/tag/1.18.98%2B51) - 13 April 2021 (
 
-- :adhesive_bandage: Temp fix for offsetted **hijri date** [#54](../issues/54), I just change the assignation for G`etStorage()` when app started. This will affect only for new installs, where `GetStorage()` object not existed yet, existing user will need to adjust the hijri date manually. Guide to change offset date can be find [here](http://bit.ly/mpthijrioffset).
+- :adhesive_bandage: Temporary fix the offsetted **hijri date** [#54](../issues/54), I just change the assignation for G`etStorage()` when app started. This will affect only for new installs, where `GetStorage()` object not existed yet, existing user will need to adjust the hijri date manually. Guide to change offset date can be find [here](http://bit.ly/mpthijrioffset).
   Change colour for some elements.
 - Hide keyboard after press send in **Send feedback** option.
 - Change response text after submit feedback.
@@ -190,7 +190,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Fix some Flutter **button deprecation** including `OutlineButton`, `RaisedButton` & `FlatButton`. [Flutter notice](https://docs.google.com/document/d/1yohSuYrvyya5V1hB6j9pJskavCdVq9sVeTqSoEPsWH0/edit?usp=sharing).
 - Change some random information. Yea random typo, grammar itu ini.
 - Change `Accept this location` to `Set this location` in locationChooser dialog.
-- [CODE] Upgrade f[lutter_local_notification](https://pub.dev/packages/flutter_local_notifications) to `4.0.1`, it has breaking changes. Looking at the [changelog](https://pub.dev/packages/flutter_local_notifications/changelog#400), I hoping there is some increase in notification scheduler performance.
+- [CODE] Upgraded [flutter_local_notification](https://pub.dev/packages/flutter_local_notifications) to `4.0.1`. Looking at the [changelog](https://pub.dev/packages/flutter_local_notifications/changelog#400), I hoping there is some increase in **notification scheduler performance.**
 - Others (may) not documented.
 
 ## [Ver `1.13.91-hotfix2`](../releases/tag/1.13.91-hotfix2%2B43) - 19 February 2021
