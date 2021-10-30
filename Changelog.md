@@ -32,7 +32,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
   - Added **other prayer times** (Imsak & Dhuha)
   - Smaller gaps in between Column, so user wont have to scroll to far.
   - Added tooltip to some column headers.
-- 👽 **API Migration** from mpti906 to JAKIM e-solat API. Fixed [#83](../issues/81). A part of [#82](../pull/82). [Why?](../pull/82#issuecomment-927835374)
+- :alien: **API Migration** from mpti906 to JAKIM e-solat API. Fixed [#83](../issues/81). A part of [#82](../pull/82). [Why?](../pull/82#issuecomment-927835374)
 - :building_construction: Added [backup API](https://mpt-backup-api.herokuapp.com/) if Jakim's server is down.
 - :art: Using [grouped_list](https://pub.dev/packages/grouped_list) in manual location chooser. List is now grouped by their negeri, with a minor UI change for better indication that the zone is currently selected.
 - :truck: Changed the way how app is saving zone to device. Previously saving location using their index (`int`), but it will face problem if later JAKIM want to change their zone (add/remove). So now it will save the Jakim Code (`String`) itself. Your saved data will be migrated automatically.
