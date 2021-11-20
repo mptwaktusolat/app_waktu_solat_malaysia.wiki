@@ -3,9 +3,24 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.2.8`](../releases/tag/2.2.5%2B81) - 20 November 2021
+
+- :arrow_up: Migrated [share](https://pub.dev/packages/share) to [share_plus](https://pub.dev/packages/share_plus).
+- :bug: Fixed **empty text** in Zone Chooser - When `locality` is empty, use `name` instead. [#67](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/67)
+- :wastebasket: Removed `kStoredLocationLocality` key (no longer needed).
+- :bell: Re-enable **Salam Jumaat** wish in notification. [#81](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/81)
+- :fire: Remove the word `NEW` on notification type options.
+- :construction: Added **warning/disclaimer/consent page** before using qibla compass. _Inspired by JAKIM app._
+- :bento: Changed calibrate compass image asset.
+- :lipstick: **Beautify** qibla calibrate dialog.
+- :arrow_up: Upgraded 4 major dependencies & 47 other dependencies.
+- :building_construction: Drop support for [**Android 4.4**](https://developer.android.com/studio/releases/platforms#4.4) and below. Changed `compileSdkVersion` to 31 & `minSdkVersion` to 20 in **build.gradle** file.
+- :recycle: Implements Flutter **best practice** including fix relative imports, Widget class, unused parameters and more.
+- :pencil2: Added name and value to debug notification.
+
 ## [Ver. `2.2.5`](../releases/tag/2.2.5%2B81) - 11 October 2021
 
-- :arrow_up: Migrated **deprecated** [device_info](https://pub.dev/packages/device_info) and [package_info](https://pub.dev/packages/package_info) to **plus** version; [device_info_plus](https://pub.dev/packages/device_info_plus) and [package_info_plus](https://pub.dev/packages/package_info_plus) respectively.
+- :arrow_up: Migrated [device_info](https://pub.dev/packages/device_info) and [package_info](https://pub.dev/packages/package_info) to **plus** version; [device_info_plus](https://pub.dev/packages/device_info_plus) and [package_info_plus](https://pub.dev/packages/package_info_plus) respectively.
 - :new: **Subtle red indicator** will be shown if latest version of the app is available.
   - Location: **Menu** button on bottom navigation bar.
   - Android <= 23 will no longer supported in the upcoming version.
