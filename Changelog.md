@@ -3,7 +3,7 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## [Ver. `2.2.8`](../releases/tag/2.2.5%2B81) - 20 November 2021
+## [Ver. `2.2.8`](../releases/tag/2.2.8%2B84) - 21 November 2021
 
 - :arrow_up: Migrated [share](https://pub.dev/packages/share) to [share_plus](https://pub.dev/packages/share_plus).
 - :bug: Fixed **empty text** in Zone Chooser - When `locality` is empty, use `name` instead. [#67](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/67)
