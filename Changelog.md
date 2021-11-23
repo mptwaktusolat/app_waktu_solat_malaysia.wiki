@@ -3,6 +3,12 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.2.8-hotfix.1`](../releases/tag/2.2.8%2B84) - 23 November 2021
+
+- :arrow_up: Upgrade [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications) to version **9.1.4**. Mainly to address a fix to `java.util.concurrent.RejectedExecutionException` crashes which impacted previous release. More info of this issue can be found [here](https://github.com/MaikuB/flutter_local_notifications/issues/1397).
+- :heavy_minus_sign: Remove [auto_size_text](https://pub.dev/packages/auto_size_text).
+- :arrow_up: Upgrade other dependencies.
+
 ## [Ver. `2.2.8`](../releases/tag/2.2.8%2B84) - 21 November 2021
 
 - :arrow_up: Migrated [share](https://pub.dev/packages/share) to [share_plus](https://pub.dev/packages/share_plus).
