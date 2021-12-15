@@ -3,6 +3,16 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.2.9`](../releases/tag/2.2.9%2B86) - 16 December 2021
+
+- :dodo: Build with [**Flutter 2.8**](https://medium.com/flutter/whats-new-in-flutter-2-8-d085b763d181), which claims to have performance improvements in reduction in **startup latency** of 50% when running on a low-end Android device, and a 10% improvement on high-end devices.
+- :coffin: Remove location migration code.
+- :new: Added **updates available** page. https://imgur.com/a/2FXDNYL
+- :arrow_up: Upgrade dependencies including few major. 215d46ab34ce63bb5b4f4fb4f2460ccfc09e6949
+- :technologist: Code related changes
+  - Change `describeEnum` to `byName` method in Theme Setting. (New in Dart 2.15) 7db2ffdec6b5532d1a7c2a355f8961c157a7f24a
+  - Organize imports 693830e41443153af901ef1c57944e9936997691
+
 ## [Ver. `2.2.8-hotfix.1`](../releases/tag/2.2.8%2B84) - 23 November 2021
 
 - :arrow_up: Upgrade [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications) to version **9.1.4**. Mainly to address a fix to `java.util.concurrent.RejectedExecutionException` crashes which impacted previous release. More info of this issue can be found [here](https://github.com/MaikuB/flutter_local_notifications/issues/1397).
@@ -178,7 +188,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - Added `more apps by me` link in AboutPage.dart.
 - Restructured text in AboutPage.dart; Added link to e-solat [Jakim page](https://www.e-solat.gov.my/) and [MPTi906 API](https://mpt.i906.my/api.html) website.
 
-## [Ver `1.18.98`](../releases/tag/1.18.98%2B51) - 13 April 2021 (
+## [Ver `1.18.98`](../releases/tag/1.18.98%2B51) - 13 April 2021
 
 - :adhesive_bandage: Temporary fix the offsetted **hijri date** [#54](../issues/54), I just change the assignation for G`etStorage()` when app started. This will affect only for new installs, where `GetStorage()` object not existed yet, existing user will need to adjust the hijri date manually. Guide to change offset date can be find [here](http://bit.ly/mpthijrioffset).
   Change colour for some elements.
