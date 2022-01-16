@@ -76,7 +76,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 ## [Ver `2.1.0`](../releases/tag/2.1.0%2B72) - 2 September 2021
 
 - :bug: Fix wrong zone for some **Sarawak** district - Fix wrong mapping from JAKIM code to mpti906 location code that resulting in fetching the wrong prayer time. Affected user may need to change to other location and change back to your actual location to clear up the cache. (Thanks to some users for reporting this issue)
-- 🚑 Fixed **jankiness issue** after ads is loaded. Replaces the official `google_mobile_ads` package with [@atrope](https://github.com/atrope)'s [fork](https://github.com/SuaMusica/googleads-mobile-flutter).
+- 🚑 Fixed **jankiness issue** when scroll with inline banner ads. Replaces the official `google_mobile_ads` package with [@atrope](https://github.com/atrope)'s [fork](https://github.com/SuaMusica/googleads-mobile-flutter).
 - ♿ Adjust link text colour contrast to **improve readability** in About page.
 - :arrow_up: Upgrade 19+ dependencies.
 
