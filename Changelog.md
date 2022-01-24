@@ -8,10 +8,10 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :dodo: Build with [**Flutter 2.8**](https://medium.com/flutter/whats-new-in-flutter-2-8-d085b763d181), which claims to have performance improvements in reduction in **startup latency** of 50% when running on a low-end Android device, and a 10% improvement on high-end devices.
 - :coffin: Remove location migration code.
 - :new: Added **updates available** page. https://imgur.com/a/2FXDNYL
-- :arrow_up: Upgrade dependencies including few major. 215d46ab34ce63bb5b4f4fb4f2460ccfc09e6949
+- :arrow_up: Upgrade dependencies including few major. Commit ref [`215d46a`](../commit/215d46ab34ce63bb5b4f4fb4f2460ccfc09e6949)
 - :technologist: Code related changes
-  - Change `describeEnum` to `byName` method in Theme Setting. (New in Dart 2.15) 7db2ffdec6b5532d1a7c2a355f8961c157a7f24a
-  - Organize imports 693830e41443153af901ef1c57944e9936997691
+  - Change `describeEnum` to `byName` method in Theme Setting. (New in Dart 2.15). Commit ref [`7db2ffd`](../commit/7db2ffdec6b5532d1a7c2a355f8961c157a7f24a)
+  - Organize imports. Commit ref [`693830e`](../commit/693830e41443153af901ef1c57944e9936997691)
 
 ## [Ver. `2.2.8-hotfix.1`](../releases/tag/2.2.8%2B84) - 23 November 2021
 
