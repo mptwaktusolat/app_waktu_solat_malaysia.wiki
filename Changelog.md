@@ -8,6 +8,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :globe_with_meridians: Added **Bahasa Melayu** to the app! :tada:
   - For for time installation, user will be **prompted to choose** their preferred language. _Default to their device locale (en/ms)_
   - For others, language can be changed in **Setting** page.
+  - Revert the changes made in [#45](../issues/45). Naming convention are now based on language.
 - :alembic: For every app updates installed, the app will show a **What's New** dialog.
   - _for eg:_ this update will prompt user to select language.
 - :heavy_plus_sign: Added [flutter_markdown](https://pub.dev/packages/flutter_markdown) to easily format rich text without messing around with TextSpan(s)
