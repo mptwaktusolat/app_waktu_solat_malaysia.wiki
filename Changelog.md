@@ -3,6 +3,23 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.3.0`](../releases/tag/2.2.9%2B86) - 27 January 2021
+
+- :globe_with_meridians: Added **Bahasa Melayu** to the app! :tada:
+  - For for time installation, user will be **prompted to choose** their preferred language. _Default to their device locale (en/ms)_
+  - For others, language can be changed in **Setting** page.
+- :alembic: For every app updates installed, the app will show a **What's New** dialog.
+  - _for eg:_ this update will prompt user to select language.
+- :heavy_plus_sign: Added [flutter_markdown](https://pub.dev/packages/flutter_markdown) to easily format rich text without messing around with TextSpan(s)
+- :fireworks: Change `2021` reference to `2022`. _Eg: legalese, app name etc._
+- :bento: Added/rearrange few assets in onboarding screeen.
+  - New source to yoink some icons :sunglasses:: [**3d assets**](https://3dicons.co/).
+- :adhesive_bandage: Added <kbd>Dismiss</kbd> button to hide the notification issue prompt permanently (in app body).
+- :monocle_face: Add `zone`, `app locale` & `device locale` to **Send Feedback** metadata. https://imgur.com/a/huPiGeK
+- :technologist: Other changes
+  - Fixed grammars, wordings etc. in few places.
+  - Code refactor
+
 ## [Ver. `2.2.9`](../releases/tag/2.2.9%2B86) - 16 December 2021
 
 - :dodo: Build with [**Flutter 2.8**](https://medium.com/flutter/whats-new-in-flutter-2-8-d085b763d181), which claims to have performance improvements in reduction in **startup latency** of 50% when running on a low-end Android device, and a 10% improvement on high-end devices.
