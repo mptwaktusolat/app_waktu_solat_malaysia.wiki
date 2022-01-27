@@ -3,7 +3,7 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## [Ver. `2.3.0`](../releases/tag/2.2.9%2B86) - 27 January 2021
+## [Ver. `2.3.0`](../releases/tag/2.3.0%2B89) - 27 January 2021
 
 - :globe_with_meridians: Added **Bahasa Melayu** to the app! :tada:
   - For for time installation, user will be **prompted to choose** their preferred language. _Default to their device locale (en/ms)_
@@ -16,6 +16,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
   - New source to yoink some icons :sunglasses:: [**3d assets**](https://3dicons.co/).
 - :adhesive_bandage: Added <kbd>Dismiss</kbd> button to hide the notification issue prompt permanently (in app body).
 - :monocle_face: Add `zone`, `app locale` & `device locale` to **Send Feedback** metadata. https://imgur.com/a/huPiGeK
+- :wheelchair: Initial implementation of **Semantics**. [#97](../issues/97)
 - :technologist: Other changes
   - Fixed grammars, wordings etc. in few places.
   - Code refactor
@@ -39,9 +40,9 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 ## [Ver. `2.2.8`](../releases/tag/2.2.8%2B84) - 21 November 2021
 
 - :arrow_up: Migrated [share](https://pub.dev/packages/share) to [share_plus](https://pub.dev/packages/share_plus).
-- :bug: Fixed **empty text** in Zone Chooser - When `locality` is empty, use `name` instead. [#67](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/67)
+- :bug: Fixed **empty text** in Zone Chooser - When `locality` is empty, use `name` instead. [#67](../issues/67)
 - :wastebasket: Removed `kStoredLocationLocality` key (no longer needed).
-- :bell: Re-enable **Salam Jumaat** wish in notification. [#81](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/81)
+- :bell: Re-enable **Salam Jumaat** wish in notification. [#81](../issues/81)
 - :fire: Remove the word `NEW` on notification type options.
 - :construction: Added **warning/disclaimer/consent page** before using qibla compass. _Inspired by JAKIM app._
 - :bento: Changed calibrate compass image asset.
