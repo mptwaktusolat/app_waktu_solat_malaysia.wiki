@@ -3,7 +3,7 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## [Ver. `2.3.0`](../releases/tag/2.3.0%2B89) - 27 January 2021
+## [Ver. `2.3.0`](../releases/tag/2.3.0%2B89) - 27 January 2022
 
 - :globe_with_meridians: Added **Bahasa Melayu** to the app! :tada:
   - For for time installation, user will be **prompted to choose** their preferred language. _Default to their device locale (en/ms)_
@@ -217,15 +217,15 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver `1.18.97`](../releases/tag/1.18.98%2B51) - 28 March 2021
 
-- **Flutter** 2.0
-- Added `Scrollbar` to the location lists.
+- :dodo: **Flutter** 2.0
+- :sparkles: Added `Scrollbar` to the location lists.
 - :heavy_plus_sign: [cloud_firestore](https://pub.dev/packages/cloud_firestore), [firebase_core](https://pub.dev/packages/firebase_core), [device_info](https://pub.dev/packages/device_info)
-- **Feedback page redesign**, user no longer use email as medium of sending the report. Now the data is transmitted via Firebase Firestore. The pro of this method is that user can remain **anonymous**, but it is recommended to **provide an email** address so that I can contact you for following up the issue.
+- :lipstick: **Feedback page redesign**, user no longer use email as medium of sending the report. Now the data is sent via Firebase Firestore. The pro of this method is that user can remain **anonymous**, but it is recommended to **provide an email** address so that I can contact you for following up the issue.
 - :art: Redesign a little bit in AboutPage.dart including changing font in version text, bring down the copyright legalese.
 - :arrow_up: Upgrade most dependencies to **null safety** versions.
-- Fix attempt for the [#56](../issues/56). Not sure about the issue tbh.
-- Fixed **offset Hijri date** on both web and Android (Issue [#59](../issues/59)) - Ability to adjust the offset by +-2 days.
-- [CODE] Enable `multidex` (Android)
+- :question: Fix attempt for the [#56](../issues/56). Not sure about the issue tbh.
+- :bug: Fixed **offset Hijri date** on both web and Android (Issue [#59](../issues/59)) - Ability to adjust the offset by +-2 days.
+- :wrench: Enabled `multidex` (Android)
 - :fire: Code cleanup & minor UI fix.
 
 ## [Ver `1.15.94`](../releases/tag/1.15.93%2B46) - 28 February 2021
@@ -257,18 +257,18 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 ## [Ver `1.13.87`](../releases/tag/1.13.87%2B41) - 17 February 2021
 
 - :heavy_plus_sign: Added [geocoding](https://pub.dev/packages/geocoding).
-- Prayer time zone is now **detected in app**. This should fix the issue [#28](../issues/28) where some location is wrongly detected.
+- :round_pushpin: Prayer time zone is now **detected in app**. This should fix the issue [#28](../issues/28) where some location is wrongly detected.
   - Caveat: Geocoding plugin uses **Google Play Service API**, so, devices like Huawei may not be supported.
   - Previously, user location is sent to `mpti906` API for getting JAKIM code. _(Introduced in ver. [`1.3.15`](#ver-1315---29-september-2020))_
   - Honorable mention to Mr. Aizal Manan who contribute ideas in fixing this issue.
-- Prayer time data now fetched directly from [e-solat JAKIM](https://www.e-solat.gov.my/) API. No more [mpti906](https://mpt.i906.my/) API.
+- :sparkles: Prayer time data now fetched directly from [e-solat JAKIM](https://www.e-solat.gov.my/) API. No more [mpti906](https://mpt.i906.my/) API.
 - :tada: Added **Qibla compass** feature. Thanks to [flutter_qiblah](https://pub.dev/packages/flutter_qiblah) and its example (I take most of the code from there hehe 👀)
 - Bump `compileSdkVerison` and `targetSdkVersion` to **`30`** (Android 11 support)
-- Change naming convention to Malay nomenclature [#45](../issues/45). However, notification name not effected (or the notification channel will be messed up).
+- :truck: Change naming convention to Malay nomenclature [#45](../issues/45). However, notification name not effected (or the notification channel will be messed up).
 - :fire: [Code] Remove prayer name dart class.
 - :heavy_plus_sign: Added [font_awesome_flutter](https://pub.dev/packages/font_awesome_flutter) to replace most of material icons in app.
-- Changes in prayer email feedback template
-- Use `BouncingScrollPhysics` (like in iOS) in About page. _Saja nak kasi kepelbagaian design haha._
+- :lipstick: Changes in prayer email feedback template
+- :lipstick: Use `BouncingScrollPhysics` (like in iOS) in About page. _Saja nak kasi kepelbagaian design haha._
 
 ## [Ver `1.12.76-stable`](../releases/tag/1.12.76-stable%2B36) - 27 January 2021
 
@@ -353,8 +353,8 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - MPT is now **open sourced** :tada:. It is licensed under [GPL-3.0](../blob/master/LICENSE).
 - :wheelchair: Fixed some text are not readable during light/dark mode. Refer issue [#18](../issues/18)
 - :wastebasket: Cleaned up feedback email template. Removed unwanted content. Refer issue [#19](../issues/19)
-- **Privacy Policy** and **Release Notes** now open in app WebView.
-- Theme page shortcut in bottomAppBar.
+- :page_facing_up: **Privacy Policy** and **Release Notes** now open in app WebView.
+- :lipstick: Theme page shortcut in bottomAppBar.
 
 ## [Ver `1.5.29`](../releases/tag/1.5.29%2B14) - 8 October 2020
 
