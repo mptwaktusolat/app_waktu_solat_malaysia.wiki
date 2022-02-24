@@ -3,6 +3,10 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.3.3`](../releases/tag/2.3.3%2B91) - 24 February 2022
+
+- TODO
+
 ## [Ver. `2.3.0`](../releases/tag/2.3.0%2B89) - 27 January 2022
 
 - :globe_with_meridians: Added **Bahasa Melayu** to the app! :tada:
@@ -71,7 +75,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver. `2.2.3`](../releases/tag/2.2.3%2B79) - 28 September 2021
 
-- :sweat_smile: Fixed time from API is being **wrongly parsed** as 12-Hour system (supposedly 24-Hour system), causing wrong time shown for some zones _(eg: Zohor time in Sabah)_. Issue [#85](../issues/85). Thank you, anonymous user for alerting me about this issue. (Yes, this is repeated issue similar to [this](#ver-11389-hotfix---19-february-2021) update back then :man_facepalming:)
+- :sweat*smile: Fixed time from API is being **wrongly parsed** as 12-Hour system (supposedly 24-Hour system), causing wrong time shown for some zones *(eg: Zohor time in Sabah)\_. Issue [#85](../issues/85). Thank you, anonymous user for alerting me about this issue. (Yes, this is repeated issue similar to [this](#ver-11389-hotfix---19-february-2021) update back then :man_facepalming:)
 - :lipstick: Minor UI change manual location chooser - cleaner header textstyle.
 - :alembic: Temporary disable `Salam Jumaat` wish (`summary`) in notification. Issue [#81](../issues/81).
 
