@@ -5,7 +5,9 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver. `2.3.3`](../releases/tag/2.3.3%2B91) - 24 February 2022
 
-- TODO
+- _Details will be added soon_
+- Code changes
+  - [Comparing 2.3.0 <- 2.3.3](../compare/2.3.0+89...2.3.3+91)
 
 ## [Ver. `2.3.0`](../releases/tag/2.3.0%2B89) - 27 January 2022
 
