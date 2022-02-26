@@ -5,9 +5,25 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver. `2.3.3`](../releases/tag/2.3.3%2B91) - 24 February 2022
 
-- _Details will be added soon_
-- Code changes
-  - [Comparing 2.3.0 <- 2.3.3](../compare/2.3.0+89...2.3.3+91)
+- :alien: [**Flutter 2.10**](https://medium.com/flutter/whats-new-in-flutter-2-10-5aafb0314b12) changes
+  - Update `android:name` property in **AndroidManifest.xml**.
+  - Update `jcenter()` to `mavenCentral()` in **build.gradle**.
+  - Use kotlin latest version `1.6.10`.
+- :bug: Fixed the long lasting **wrong hijri** date issue [#54](../issues/54). Hijri date is now consume directly from JAKIM.
+  - :heavy_minus_sign: Removed [hijri](https://pub.dev/packages/hijri) and [firebase_remote_config](https://pub.dev/packages/firebase_remote_config).
+  - However, I'll keep the remote config maintained for a few months (for user that didn't update the app yet).
+- :new: In addition, **hijri date** column has been added to the full prayer timetable page.
+- :sparkles: Also added new **setting dialog** in full timetable page. Currently there's only an option to **hide/unhide the hijri column**. [Watch video](https://youtu.be/8GHvPJrAA0I).
+- :satellite: Added **timeout** to JAKIM api request. This is to prevent the app loading indefinitely because sometimes JAKIM server didn't return any response in case of error.
+- :arrow_up: **Upgrade** depdendencies
+  - Including two major version upgrade: [flutter_web_browser](https://pub.dev/packages/flutter_web_browser/changelog#0170) & [introduction_screen](https://pub.dev/packages/introduction_screen/changelog#300)
+- :globe_with_meridians: **Fix missing translation** in Update Checker page.
+- :lipstick: **Improve UI** & text formatting in Update Checker page. [Screenshots](https://imgur.com/a/lwsU4dK).
+- :wheelchair: Added **semantics** in introduction_screen and in ZoneChooser. [#97](../issues/97)
+- :children_crossing: **Prevent ads** from showing when error is occured when fetching prayer times - Hope it will improve the user experience.
+- :page_facing_up: Added [Google Fonts ](https://fonts.google.com/) license. [#91](../issues/91).
+- :wastebasket: Code cleanup, fixed imports, renamed files and classes, delete unused files, organizing files structure etc.
+- :left_right_arrow: [Comparing 2.3.0 <- 2.3.3](../compare/2.3.0+89...2.3.3+91)
 
 ## [Ver. `2.3.0`](../releases/tag/2.3.0%2B89) - 27 January 2022
 
