@@ -3,6 +3,14 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.3.5`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.3.5%2B93) - 5 March 2022
+
+- :bug: Fixed notification failed to schedule. This is due to slight api changes that failed the date parser to convert the date correctly. [#103](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/103)
+- :sparkles: New **Tasbih**. It features a simple beads and a counter. Can be accessed via the pray icon at the navigation bar. [#103](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/37) _#RoadToRamadan_
+- :speech_balloon: Minor tweak in the date format on the homepage. [Screenshot](https://imgur.com/a/NKIGIpB)
+- :lipstick: **System Navigation bar** colour now follows the app theme. [#101](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/101)
+- :truck: [Developer debug feature] Moves notification related part from debug dialog to notification setting page. [Screenshot](https://imgur.com/a/2zQDglz)
+
 ## [Ver. `2.3.3`](../releases/tag/2.3.3%2B91) - 24 February 2022
 
 - :alien: [**Flutter 2.10**](https://medium.com/flutter/whats-new-in-flutter-2-10-5aafb0314b12) changes
