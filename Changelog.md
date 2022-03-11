@@ -3,6 +3,11 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## Ver. `2.3.5-hotfix` - 11 March 2022
+
+- :bug: Fixed **notification not getting resheduled** when changing location. [#104](../issues/104). Also fixed other notification issues [#105](../issues/105) that came with (probably) [February Update](#ver-233---24-february-2022).
+- :rewind: **What's New** dialog no longer show detailed changelog. Will provide link to this page only. [Screenshot](https://imgur.com/a/GpOCsKP)
+
 ## [Ver. `2.3.5`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.3.5%2B93) - 5 March 2022
 
 - :bug: Fixed notification failed to schedule. This is due to slight api changes that failed the date parser to convert the date correctly. [#103](https://github.com/iqfareez/app_waktu_solat_malaysia/issues/103)
