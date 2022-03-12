@@ -1,7 +1,0 @@
-# Screenshots
-
-TODO
-
-# Videos
-
-TODO
