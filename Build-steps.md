@@ -2,7 +2,7 @@
 
 ### Prerequisites
 
-- Complete the Flutter installation. https://docs.flutter.dev/get-started/install
+- Complete the Flutter and Dart installation. https://docs.flutter.dev/get-started/install
 - Setup your editor. https://docs.flutter.dev/get-started/editor
 - Setup Firebase project. Get the `google_services.json` file.
 

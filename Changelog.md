@@ -3,9 +3,19 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## Ver. `2.4.0` - 4 April 2022
+## [Ver. `2.4.0`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.4.0%2B97) - 4 April 2022
 
-- Will update the changelog later inshallah. Selamat berpuasa.
+- :sparkles: Added option to view **last one third of the night** in full prayer timetable. [#102](../issues/102).
+- :lipstick: System bar is now **transparent**. [Screenshot](https://imgur.com/a/RcTAd6B) _(Most apps slowly implement this so why no wont us :hand_over_mouth:)_
+- :lipstick: Correct the un-uniform **tasbih icon colour** at the bottom app bar.
+- :globe_with_meridians: **Fix missing translation** for prayer timetable settings.
+- :chart_with_upwards_trend: Give route name to `Navigator.push()` for **Analytics** purposes.
+- :arrow_up: **Upgrade** dependencies
+  - Major upgrade: [share_plus](https://pub.dev/packages/share_plus), [font_awesome_flutter](https://pub.dev/packages/font_awesome_flutter) and [geolocator](https://pub.dev/packages/geolocator)
+- :heavy_plus_sign: Added [firebase_analytics](https://pub.dev/packages/firebase_analytics).
+- :coffin: Remove references to hijri offset.
+- :technologist: [Dev] Change JAKIM model datatypes for prayer time data. Previously using list of UNIX timestamp, now Object of DateTime(s).
+- :technologist: [Dev] Replaced open in app review to notification setting notice.
 
 ## [Ver. `2.3.5-hotfix`](../releases/tag/2.3.5-hotfix%2B95) - 11 March 2022
 
