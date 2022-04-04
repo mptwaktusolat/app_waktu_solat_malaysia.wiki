@@ -3,6 +3,10 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## Ver. `2.4.0` - 4 April 2022
+
+- Will update the changelog later inshallah. Selamat berpuasa.
+
 ## [Ver. `2.3.5-hotfix`](../releases/tag/2.3.5-hotfix%2B95) - 11 March 2022
 
 - :bug: Fixed **notification not getting rescheduled** when changing location. [#104](../issues/104). Also fixed other notification issues [#105](../issues/105) that came with (probably) [February Update](#ver-233---24-february-2022).
