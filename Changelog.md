@@ -3,7 +3,12 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## [Ver. `2.4.0`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.4.0%2B97) - 4 April 2022
+## [Ver. `2.4.0-hotfix.1`](../releases/tag/2.4.0-hoxfix.1%2B98) - 9 April 2022
+
+- :ambulance: Fixed **`Connection reset by peer`** error. Caused by JAKIM server. [#113](../issues/103)
+- :technologist: [Dev] Use **enum** for share target function.
+
+## [Ver. `2.4.0`](../releases/tag/2.4.0%2B97) - 4 April 2022
 
 - :sparkles: Added option to view **last one third of the night** in full prayer timetable. [#102](../issues/102).
 - :lipstick: System bar is now **transparent**. [Screenshot](https://imgur.com/a/RcTAd6B) _(Most apps slowly implement this so why no wont us :hand_over_mouth:)_
