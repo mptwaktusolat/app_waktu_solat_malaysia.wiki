@@ -3,6 +3,10 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## Ver. `2.4.2` - 27 May 2022
+
+- to write later
+
 ## [Ver. `2.4.0-hotfix.1`](../releases/tag/2.4.0-hoxfix.1%2B98) - 9 April 2022
 
 - :ambulance: Fixed **`Connection reset by peer`** error. Caused by JAKIM server. [#113](../issues/103)
