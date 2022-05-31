@@ -3,9 +3,25 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## Ver. `2.4.2` - 27 May 2022
+## [Ver. `2.4.2`](../releases/tag/2.4.2%2B101) - 27 May 2022
 
-- to write later
+- :new: Flutter 3.0 Upgrade
+  - Bumped the versions to 7.4 for **Gradle**, and 7.1.2 for the **Android Gradle plugin**.
+- :pencil2: Fix some typo(s) in app.
+- :bug: Fixed **unformatted time** when copy individual prayer time. Issue [#117](../issues/117)
+- :bug: 'Fixes' certificates issues from JAKIM e-solat portal. Issue [#123](../issues/123)
+- :sparkles: Made URL open accordingly. Eg: In-app browser/External applications
+- :arrow_up: Upgrade dependencies
+- :arrow_up: Major upgrade [grouped_list](https://pub.dev/packages/grouped_list) dependencies.
+- :lipstick: Fixed blurry & jagged **tasbih logo** on the bottom app bar ([Screenshots](https://imgur.com/a/bUCY6c6))
+- :lipstick: Fix **missing center titles** in some screens.
+- :lipstick: UI cleanup in qibla page. ([Screenshot](https://imgur.com/a/lBQxNtQ))
+- :heavy_plus_sign: Added [auto_start_flutter](https://pub.dev/packages/auto_start_flutter). To detect is the app support Autostart, and prompt the user to disable the settings. This should cover various notification issues such as [#89](../issues/89), [#106](../issues/106), [#108](../issues/108) etc.
+  - Add prompt to enable Autostart in onboarding screen ([Screenshot](https://imgur.com/po9W0Se))
+  - Display status if device have no autostart setting in notification troubleshoot page. ([Screenshot](https://imgur.com/TW2GhdD))
+- :heavy_minus_sign: Removed [cloud_firestore](https://pub.dev/packages/cloud_firestore) dependency.
+  - **Feedback page**: I created a [server](https://mpt-firestore-server.herokuapp.com/) to handle all the reports submitted.
+  - **FAQ page**: Removed. Replaced with external link to our new MPT [landing page](https://mywaktusolat.vercel.app/).
 
 ## [Ver. `2.4.0-hotfix.1`](../releases/tag/2.4.0-hoxfix.1%2B98) - 9 April 2022
 
