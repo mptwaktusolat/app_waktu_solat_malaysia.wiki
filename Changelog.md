@@ -3,6 +3,10 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## Ver. `2.4.4` - 1 July 2022
+
+- Will be updated
+
 ## [Ver. `2.4.2`](../releases/tag/2.4.2%2B101) - 27 May 2022
 
 - :new: Flutter 3.0 Upgrade
