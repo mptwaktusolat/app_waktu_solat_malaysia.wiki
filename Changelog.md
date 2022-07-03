@@ -8,7 +8,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :arrow_up: Upgrade dependencies (including major: [device_info_plus](https://pub.dev/packages/device_info_plus), [google_fonts](https://pub.dev/packages/google_fonts))
 - :sparkles: New feature: **quick actions**.
   - **Quickly open** Qibla compass/Timetable/Tasbih pages from your home screen/launcher icon. [Screenshot](https://imgur.com/gtGuoDT)
-  - Added [quick_actions](https://pub.dev/packages/quick_actions)
+  - Added [quick_actions](https://pub.dev/packages/quick_actions) dependency.
   - Added icons and made some modification to l10n.
 - :chart_with_upwards_trend: Added analytics to record **api fetching method** (`jakim`, `cached`, or `backup`)
 - :card_file_box: Added **device locale** and **offset time** properties to device info in feedback page.
@@ -17,7 +17,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :truck: Migrated to official [google_mobile_ads](https://pub.dev/packages/google_mobile_ads) package as the jankiness issue with Android is [finally resolved](https://github.com/googleads/googleads-mobile-flutter/issues/269).
 - :technologist: **Developer experience:**
   - Added `toString()` method to `LocationCoordinateData` and `Location` class.
-  - 80-char lint rule, and .gitignore file names addition by [@agoza](https://github.com/agoza) in [#27](https://github.com/iqfareez/app_waktu_solat_malaysia/pull/127)
+  - 80-char lint rule, and `.gitignore` addition by [@agoza](https://github.com/agoza) in [#27](https://github.com/iqfareez/app_waktu_solat_malaysia/pull/127)
   - Changed few file names according to Dart convention.
   - Handled most linter warnings
 
@@ -34,12 +34,12 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :lipstick: Fixed blurry & jagged **tasbih logo** on the bottom app bar ([Screenshots](https://imgur.com/a/bUCY6c6))
 - :lipstick: Fix **missing center titles** in some screens.
 - :lipstick: UI cleanup in qibla page. ([Screenshot](https://imgur.com/a/lBQxNtQ))
-- :heavy_plus_sign: Added [auto_start_flutter](https://pub.dev/packages/auto_start_flutter). To detect is the app support Autostart, and prompt the user to disable the settings. This should cover various notification issues such as [#89](../issues/89), [#106](../issues/106), [#108](../issues/108) etc.
+- :heavy_plus_sign: Added [auto_start_flutter](https://pub.dev/packages/auto_start_flutter). To detect if the app support Autostart, and prompt the user to disable the setting. This should cover various notification issues such as [#89](../issues/89), [#106](../issues/106), [#108](../issues/108) etc.
   - Add prompt to enable Autostart in onboarding screen ([Screenshot](https://imgur.com/po9W0Se))
   - Display status if device have no autostart setting in notification troubleshoot page. ([Screenshot](https://imgur.com/TW2GhdD))
 - :heavy_minus_sign: Removed [cloud_firestore](https://pub.dev/packages/cloud_firestore) dependency.
-  - **Feedback page**: I created a [server](https://mpt-firestore-server.herokuapp.com/) to handle all the reports submitted.
-  - **FAQ page**: Removed. Replaced with external link to our new MPT [landing page](https://mywaktusolat.vercel.app/).
+  - **Feedback page**: I created a [server](https://mpt-firestore-server.herokuapp.com/) as a middleman for firebase connections.
+  - **FAQ page**: Removed. Replaced with external link to the new MPT [website](https://mywaktusolat.vercel.app/).
 
 ## [Ver. `2.4.0-hotfix.1`](../releases/tag/2.4.0-hoxfix.1%2B98) - 9 April 2022
 
@@ -58,12 +58,12 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :heavy_plus_sign: Added [firebase_analytics](https://pub.dev/packages/firebase_analytics).
 - :coffin: Remove references to hijri offset.
 - :technologist: [Dev] Change JAKIM model datatypes for prayer time data. Previously using list of UNIX timestamp, now Object of DateTime(s).
-- :technologist: [Dev] Replaced open in app review to notification setting notice.
+- :technologist: [Dev] (Debug dialog) Replaced open in-app review with notification setting notice.
 
 ## [Ver. `2.3.5-hotfix`](../releases/tag/2.3.5-hotfix%2B95) - 11 March 2022
 
 - :bug: Fixed **notification not getting rescheduled** when changing location. [#104](../issues/104). Also fixed other notification issues [#105](../issues/105) that came with (probably) [February Update](#ver-233---24-february-2022).
-- :rewind: **What's New** dialog no longer show detailed changelog. Will provide link to this page only. [Screenshot](https://imgur.com/a/GpOCsKP)
+- :rewind: **What's New** dialog no longer show detailed changelog. Instead, it will only provide link to this changelog page only. [Screenshot](https://imgur.com/a/GpOCsKP)
 
 ## [Ver. `2.3.5`](../releases/tag/2.3.5%2B93) - 5 March 2022
 
