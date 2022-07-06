@@ -3,21 +3,22 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## [Ver. `2.4.4`](https://github.com/iqfareez/app_waktu_solat_malaysia/releases/tag/2.4.4%2B103) - 1 July 2022
+## [Ver. `2.4.4`](../releases/tag/2.4.4%2B103) - 1 July 2022
 
 - :arrow_up: Upgrade dependencies (including major: [device_info_plus](https://pub.dev/packages/device_info_plus), [google_fonts](https://pub.dev/packages/google_fonts))
 - :sparkles: New feature: **quick actions**.
   - **Quickly open** Qibla compass/Timetable/Tasbih pages from your home screen/launcher icon. [Screenshot](https://imgur.com/gtGuoDT)
   - Added [quick_actions](https://pub.dev/packages/quick_actions) dependency.
   - Added icons and made some modification to l10n.
+  - Learn more of this feature [here](https://waktusolat.iqfareez.com/docs/features/quick-actions).
 - :chart_with_upwards_trend: Added analytics to record **api fetching method** (`jakim`, `cached`, or `backup`)
 - :card_file_box: Added **device locale** and **offset time** properties to device info in feedback page.
   - Also make **App build number** sends string instead of integer for **Zapier** to read it.
-- :pencil2: Correction on spelling mistake by [@agoza](https://github.com/agoza) in [#27](https://github.com/iqfareez/app_waktu_solat_malaysia/pull/127) ([screenshot](https://imgur.com/ghamMxV)),
+- :pencil2: Correction on spelling mistake by [@agoza](https://github.com/agoza) in [#27](../pull/127) ([screenshot](https://imgur.com/ghamMxV)),
 - :truck: Migrated to official [google_mobile_ads](https://pub.dev/packages/google_mobile_ads) package as the jankiness issue with Android is [finally resolved](https://github.com/googleads/googleads-mobile-flutter/issues/269).
 - :technologist: **Developer experience:**
   - Added `toString()` method to `LocationCoordinateData` and `Location` class.
-  - 80-char lint rule, and `.gitignore` addition by [@agoza](https://github.com/agoza) in [#27](https://github.com/iqfareez/app_waktu_solat_malaysia/pull/127)
+  - 80-char lint rule, and `.gitignore` addition by [@agoza](https://github.com/agoza) in [#27](../pull/127)
   - Changed few file names according to Dart convention.
   - Handled most linter warnings
 
