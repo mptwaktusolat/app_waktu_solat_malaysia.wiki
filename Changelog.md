@@ -8,6 +8,7 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - In **Feedback page**:
   - :bug: Fixed error `Converting object to an encodable object failed: Instance of 'Duration'` when user submitting feedback.
   - 🤫 Being more transparent to the user i.e. **disclosed** all data that being shared to developer **when user sending the feedback**. Includes option to hide sensitive data _eg: GPS coordinate_. [Screenshot](https://imgur.com/a/acfh1C6)
+- :technologist: [Dev] Added ability to **hide ads** for 10 minutes. Accessible from debug dialog.
 
 ## [Ver. `2.4.4`](../releases/tag/2.4.4%2B103) - 1 July 2022
 
