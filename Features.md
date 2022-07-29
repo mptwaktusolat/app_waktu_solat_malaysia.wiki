@@ -1,3 +1,3 @@
-# Full list of features
+Available in the docs https://waktusolat.iqfareez.com/docs/intro
 
-`TODO`
+However, the list is not yet completed.
