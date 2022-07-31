@@ -3,6 +3,20 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.5.0`](../releases/tag/2.5.0%2B105) - 31 July 2022
+
+- :heavy_plus_sign: Added [firebase_crashlytics ](https://pub.dev/packages/firebase_crashlytics) - to understand the crashes and hopefully be able to mitigate it.
+- :wrench: `flutterfire configure`d
+- :pencil2: In update available page, the phrase `Released 0 days ago` is changed to `Released today`.
+- :pencil2: Updated **short links.**
+- :pencil2: Change word `Frequently Asked Question` to `Documentation`. _Since it's no longer points to a faq page in previous releases ago._ [Screenshot](https://imgur.com/6uV0Gyz.png)
+- :bug: Provide **a better error message** when getting user's zone is few place where the negeri couldn't be detected. From my triage, it happen when I put the user on the water (sea). [#130](../issues/130)
+- :bug: Fixed **incorrect tooltip text** on menu button. [Screenshot](https://i.imgur.com/3GNbFhV.png)
+- :arrow_up: Upgrade dependencies (Including major: [google_mobile_ads](https://pub.dev/packages/google_mobile_ads))
+- :technologist: [**DEV**]
+  - Changed few file names to respect the Dart's naming convention.
+  - Removed deprecated splash screen manifest. [Docs](https://docs.flutter.dev/development/ui/advanced/splash-screen#migrating-from-manifest--activity-defined-custom-splash-screens)
+
 ## [Ver. `2.4.4-hotfix.1`](../releases/tag/2.4.4-hotfix.1%2B104) - 11 July 2022
 
 - In **Feedback page**:
