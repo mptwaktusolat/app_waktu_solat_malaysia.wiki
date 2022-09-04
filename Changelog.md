@@ -3,6 +3,19 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.6.0`](../releases/tag/2.6.0%2B108) - 5 September 2022
+
+- :sparkles: In full prayer timetable, the background image will show a [mosque](https://waktusolat.iqfareez.com/mosques) according to user's current zone.
+- :zap: Display detected geocoding as `subLocality` as it is appear to be more specific to the location. For example, app show `Pusat Bandar Wangsa Maju` instead of generic `Kuala Lumpur`.
+- :sparkles: Add **shake** widget on onboarding screen for Autostart adomnition (not all phones) to alert the users to enable it.
+- :zap: [MPT-Server](http://mpt-server.vercel.app/) api will now used as primary API to prayer time data, backed up with JAKIM API.
+- :children_crossing: Add email autofill hints in email field in feedback page.
+- :technologist: [DEV]
+  - Upgraded to **Flutter 3.3**.
+  - Upgrade dependencies (major: [geolocator](https://pub.dev/packages/geolocator), [quick_actions](https://pub.dev/packages/quick_actions))
+  - Bump `compileSdkVersion` to 33.
+  - Refactor jakim zones [database](https://mpt-server.vercel.app/locations).
+
 ## [Ver. `2.5.0`](../releases/tag/2.5.0%2B105) - 31 July 2022
 
 - :heavy_plus_sign: Added [firebase_crashlytics ](https://pub.dev/packages/firebase_crashlytics) - to understand the crashes and hopefully be able to mitigate it.
