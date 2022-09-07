@@ -3,7 +3,7 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## [Ver. `2.6.0`](../releases/tag/2.6.0%2B108) - 5 September 2022
+## [Ver. `2.6.0`](../releases/tag/2.6.0%2B108) - 8 September 2022
 
 - :sparkles: In full prayer timetable, the background image will show a [mosque](https://waktusolat.iqfareez.com/mosques) according to user's current zone.
 - :zap: Display detected geocoding as `subLocality` as it is appear to be more specific to the location. For example, app show `Pusat Bandar Wangsa Maju` instead of generic `Kuala Lumpur`.
