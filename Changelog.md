@@ -5,11 +5,11 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 
 ## [Ver. `2.6.0`](../releases/tag/2.6.0%2B108) - 8 September 2022
 
-- :sparkles: In full prayer timetable, the background image will show a [mosque](https://waktusolat.iqfareez.com/mosques) according to user's current zone.
-- :zap: Display detected geocoding as `subLocality` as it is appear to be more specific to the location. For example, app show `Pusat Bandar Wangsa Maju` instead of generic `Kuala Lumpur`.
-- :sparkles: Add **shake** widget on onboarding screen for Autostart adomnition (not all phones) to alert the users to enable it.
+- :sparkles: In full prayer timetable, the background image will show a [mosque](https://waktusolat.iqfareez.com/mosques) according to user's current zone. [[Screenshot]](https://imgur.com/ghzaxUe)
+- :zap: Display detected geocoding as `subLocality` as it is appear to be more specific to the location. For example, app show `Pusat Bandar Wangsa Maju` instead of generic `Kuala Lumpur`. [[Screenshot]](https://imgur.com/3yhZmcJ)
+- :sparkles: Add **shake** widget on onboarding screen for Autostart adomnition (not all phones) to alert the users to enable it. [[Video]](https://imgur.com/qDhsRcU)
 - :zap: [MPT-Server](http://mpt-server.vercel.app/) api will now used as primary API to prayer time data, backed up with JAKIM API.
-- :children_crossing: Add email autofill hints in email field in feedback page.
+- :children_crossing: Add keybaord autofill hints in email field in feedback page. [[Screenshot]](https://imgur.com/yGJEcwV)
 - :technologist: [DEV]
   - Upgraded to **Flutter 3.3**.
   - Upgrade dependencies (major: [geolocator](https://pub.dev/packages/geolocator), [quick_actions](https://pub.dev/packages/quick_actions))
