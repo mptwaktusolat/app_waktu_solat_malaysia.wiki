@@ -3,6 +3,18 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## Ver. `2.6.2` - 26 September 2022
+
+- :arrow_up: Upgrade dependencies
+- :new: **Android 12** support. Bumped `targetSdkVersion` to 31.
+- :children_crossing: In feedback page, the **letter will auto capitalize** first letter (like WhatsApp etc.)
+- :zap: Using [MPT-Server](https://mpt-server.vercel.app/)'s API to **get image mosque**
+- :pencil2: Open link when tapping on copyright information
+- :technologist: [DEV]
+  - Rename some folders to follow Dart naming convention
+  - Start write some tests
+  - Refactor some class
+
 ## [Ver. `2.6.0`](../releases/tag/2.6.0%2B108) - 8 September 2022
 
 - :sparkles: In full prayer timetable, the background image will show a [mosque](https://waktusolat.iqfareez.com/mosques) according to user's current zone. [[Screenshot]](https://imgur.com/ghzaxUe)
