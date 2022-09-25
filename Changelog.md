@@ -3,7 +3,7 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
-## Ver. `2.6.2` - 26 September 2022
+## [Ver. `2.6.2`](../releases/tag/2.6.2%2B110) - 26 September 2022
 
 - :arrow_up: Upgrade dependencies
 - :new: **Android 12** support. Bumped `targetSdkVersion` to 31.
