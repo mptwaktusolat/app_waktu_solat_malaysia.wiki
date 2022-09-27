@@ -3,6 +3,10 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.6.2-hotfix.1`](../releases/tag/2.6.2-hotfix.1%2B111) - 27 September
+
+- :rewind: Revert to use [flutter_local_notification](https://pub.dev/packages/flutter_local_notifications) version 9.9.1 and [timezone](https://pub.dev/packages/timezone) version 0.8.0. This was due to the issue [#142](../issues/142)
+
 ## [Ver. `2.6.2`](../releases/tag/2.6.2%2B110) - 26 September 2022
 
 - :arrow_up: Upgrade dependencies
