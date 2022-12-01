@@ -3,6 +3,13 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## Ver. `2.7.1` - 2 December 2022
+
+- :arrow_up: Upgrade dependencies
+  Major: [package_info_plus](https://pub.dev/packages/package_info_plus), [device_info_plus](https://pub.dev/packages/device_info_plus), [share_plus](https://pub.dev/packages/share_plus), [geolocator](https://pub.dev/packages/geolocator), [firebase_core](https://pub.dev/packages/firebase_core), [firebase_analytics](https://pub.dev/packages/firebase_analytics), [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications) & [firebase_crashlytics](https://pub.dev/packages/firebase_crashlytics)
+  - According to [fln's changelog](https://pub.dev/packages/flutter_local_notifications/changelog):
+    > `zonedSchedule()`'s implementation has switched to using [desugaring](https://developer.android.com/studio/releases/gradle-plugin#j8-library-desugaring) instead of the [ThreeTen Android Backport library](https://github.com/JakeWharton/ThreeTenABP).
+
 ## [Ver. `2.6.2-hotfix.1`](../releases/tag/2.6.2-hotfix.1%2B111) - 27 September
 
 - :rewind: Revert to use [flutter_local_notification](https://pub.dev/packages/flutter_local_notifications) version 9.9.1 and [timezone](https://pub.dev/packages/timezone) version 0.8.0. This was due to the issue [#142](../issues/142)
