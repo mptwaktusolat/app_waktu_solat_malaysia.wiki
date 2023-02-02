@@ -3,6 +3,19 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.7.3`](../releases/tag/2.7.3%2B119) - 3 February 2023
+
+- :sparkles: Added new notification option: **Short Azan**. This notification will only play the first "Allahu Akbar x2" of the azan. Maqam [Lamy](https://soundcloud.com/alafasy/lamy2005?in=alafasy/sets/athan&si=a1d4eccfcf5d4ffcaef14287ed7f8bc4&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing) from Mishary Rashid Al-Afasy [#158](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/158)
+- :sparkles: Added **azan preview** in notification settings. User can now quickly fire notification to hear how they sounds like.
+- :arrow_up: Upgrade to [**Flutter 3.7**](https://docs.flutter.dev/development/tools/sdk/release-notes/release-notes-3.7.0)
+- :arrow_up: Upgrade dependencies (major: [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications), [google_fonts](https://pub.dev/packages/google_fonts), [flutter_svg](https://pub.dev/packages/flutter_svg))
+- :new: Updated **location** based on new JAKIM's location. Added `NGS03` and replaced `KTN032` to `KTN02`. [#164](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/164)
+- :pencil2: Update copyright year (2023)
+- :boom: Make banner ads no longer inside a scroll view. This is to comply to the Google's policy. But, the share button is no longer can be docked on the bottom navigation bar :( [#168](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/168)
+- :technologist: [DEV]
+  - Renamed some filenames to follow Dart naming convention
+  - etc.
+
 ## [Ver. `2.7.1`](../releases/tag/untagged-33153f5adbe5b4b3e7f4) - 2 December 2022
 
 - :arrow_up: Upgrade dependencies
