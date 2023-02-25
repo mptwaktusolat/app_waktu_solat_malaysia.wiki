@@ -28,3 +28,7 @@ We will be using [FlutterIcon](https://www.fluttericon.com/) - Flutter custom ic
 5. Add to project and ready to be used
 
 ![FlutterIcon screenshot](https://i.imgur.com/nYHVZSZ.png)
+
+## References:
+
+- https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images
