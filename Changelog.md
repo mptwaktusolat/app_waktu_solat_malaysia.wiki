@@ -3,6 +3,12 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.7.4`](../releases/tag/2.7.4%2B120) - 4 March 2023 (11 Sya'ban 1444)
+
+- :bug: Fixed azan notification issue that plays Azan subuh for every prayer times. See issue [#173](../issues/173)
+- :label: Renamed app label. Malaysia Prayer Time is now **`Prayer Time`** (Waktu Solat Malaysia is now **`Waktu Solat`**). See [#174](../issues/174)
+- :put_litter_in_its_place: Removed unused widgets, add missing tooltips.
+
 ## [Ver. `2.7.3`](../releases/tag/2.7.3%2B119) - 3 February 2023
 
 - :sparkles: Added new notification option: **Short Azan**. This notification will only play the first "Allahu Akbar x2" of the azan. Maqam [Lamy](https://soundcloud.com/alafasy/lamy2005?in=alafasy/sets/athan&si=a1d4eccfcf5d4ffcaef14287ed7f8bc4&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing) by Mishary Rashid Al-Afasy [#158](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/158)
