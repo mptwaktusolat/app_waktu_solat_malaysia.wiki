@@ -3,6 +3,11 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.7.5`](../releases/tag/2.7.5%2B121) - 15 March 2023 (22 Sya'ban 1444)
+
+- :bug: Fix Google Play Policy issue. See [#180](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/180).
+- :heavy_plus_sign: Upgrade dependencies
+
 ## [Ver. `2.7.4`](../releases/tag/2.7.4%2B120) - 4 March 2023 (11 Sya'ban 1444)
 
 - :bug: Fixed azan notification issue that plays Azan subuh for every prayer times. See issue [#173](../issues/173)
