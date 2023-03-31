@@ -3,6 +3,11 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.7.6`](../releases/tag/2.7.6%2B122) - 31 March 2023 (9 Ramadhan 1444)
+
+- :bug: Fixed Google Play Policy issue. See [#180](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/180). Yes, again (╯°□°）╯︵ ┻━┻
+- :heavy_plus_sign: Upgrade dependencies
+
 ## [Ver. `2.7.5`](../releases/tag/2.7.5%2B121) - 15 March 2023 (22 Sya'ban 1444)
 
 - :bug: Fix Google Play Policy issue. See [#180](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/180).
