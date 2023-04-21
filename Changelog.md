@@ -3,6 +3,18 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.8.0`](../releases/tag/2.8.0%2B126) - 22 April 2023 (1 Syawal 1444)
+
+- :art: Revamped design to **Material You** (or Material 3). Feel more rounded corners, improved designs and clean UIs.
+- :art: The app themes now matched the phone's theme colours (usually derived from the wallpaper) for supported phones only.
+- :man_with_probing_cane: Increase **default text size** for prayer time text to `16`.
+- :art: **Relocate the Ads widget** to the to the top. So that the location of floating action button and snackbar are restored.
+- :pencil2: Update copyright year to `2023` _Yeah, I know it's pretty late.._
+- :passport_control: Request **notification permission** on onboarding screen (for **Android 13+** only). Previously, the app notification would be requested on the second app launches, so user wouldn't received the scheduled notification after the first launch.
+  - :arrow_up: Bump `targetSdkVersion` to 33
+- :arrow_up: Upgrade dependencies
+- :wave: Skip Autostart banner for **Samsung devices** because it was found unnnecessary. User couldn't even change the app settings.
+
 ## [Ver. `2.7.6`](../releases/tag/2.7.6%2B122) - 31 March 2023 (9 Ramadhan 1444)
 
 - :bug: Fixed Google Play Policy issue. See [#180](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/180). Yes, again (╯°□°）╯︵ ┻━┻
