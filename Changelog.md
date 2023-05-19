@@ -3,6 +3,21 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.8.1`](../releases/tag/2.8.1%2B128) - 19 May 2023 (28 Syawal 1444)
+
+- :art: New and **refreshed zone selection** UI. [#196](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/196)
+  - Fixed zone not sorted correctly. [#187](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/187)
+- :sparkles: Current **active prayer time is now highlighted** in the prayer time list. _For example, if the current time is 2:12 PM, the Zohor prayer time will be highlighted in the prayer time list._
+- :bug: Fixed text not visible when dark mode is on.
+- 💙 Upgrade to [Flutter 3.10](https://docs.flutter.dev/release/release-notes/release-notes-3.10.0) _(Latest stable release)_
+- :arrow_up: Update dependencies.
+  - major: [package_info_plus](https://pub.dev/packages/package_info_plus), [device_info_plus](https://pub.dev/packages/device_info_plus), [share_plus](https://pub.dev/packages/share_plus), [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications), [google_mobile_ads](https://pub.dev/packages/google_mobile_ads)
+- :technologist: [DEV]
+  - Reports platforms error to Crashlytics a78f5086bdb74b97c496e530f1c71f1b342bd954
+  - Fix some lint errors 203cb8dba1019aeb8c3d3755912fe127b48c1882
+
+**Full Changelog**: https://github.com/mptwaktusolat/app_waktu_solat_malaysia/compare/2.8.0+126...2.8.1+128
+
 ## [Ver. `2.8.0`](../releases/tag/2.8.0%2B126) - 22 April 2023 (1 Syawal 1444)
 
 - :art: Revamped design to **Material You** (or Material 3). Feel more rounded corners, improved designs and clean UIs.
