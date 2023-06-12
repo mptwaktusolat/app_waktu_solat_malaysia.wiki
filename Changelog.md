@@ -3,6 +3,10 @@ _**Q:** How this is difference to the one in [Releases](../releases) page?
 
 _Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
 
+## [Ver. `2.8.2`](../releases/tag/2.8.2%2B129) - 13 Jun 2023 (24 Zulkaedah 1444)
+
+- :bug: Fixed notification bug where it fails to schedule some prayer notification due to notification ID collision. See [#201](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/201)
+
 ## [Ver. `2.8.1`](../releases/tag/2.8.1%2B128) - 19 May 2023 (28 Syawal 1444)
 
 - :art: New and **refreshed zone selection** UI. [#196](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/196)
