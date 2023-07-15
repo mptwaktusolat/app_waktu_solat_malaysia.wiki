@@ -1,7 +1,19 @@
 _**Q:** How this is difference to the one in [Releases](../releases) page?
 **A:** This one excludes the pre-releases changelog. IOW, this changelog page is what the end-user would cares about._
 
-_Also, this changelog focused on **Android** releases only. Maaf, web release di-anaktirikan_
+_This changelog is relevant for **Android** releases only._
+
+## [Ver. `2.9.0`](../releases/tag/2.9.0%2B132) - 15 July 2023 (27 Zulhijjah 1444)
+
+- 🎈 Using the latest API update from [mpt-server](https://mpt-server.vercel.app/)
+  - Prayer time API now using [solat-v2](https://waktusolat.iqfareez.com/api#tag/solat-v2) endpoint
+  - **Improved accuracy** when detecting one's prayer zone - now using pre-defined zone definition instead of just calculating the nearest point of the prayer time zone to the user location. For more details, please see issue [#188](../issues/188)
+- :arrow_up: Upgrade dependencies (major ones included: [http](https://pub.dev/packages/http), [google_fonts](https://pub.dev/packages/google_fonts), [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications), [app_settings](https://pub.dev/packages/app_settings))
+- :bug: Possibly fixed error related to notification scheduling. [#203](../issues/203)
+- :rewind: Revert adding the error message in zone_chooser dialog [5adc2cd](../commit/5adc2cdfee32f05c81643bba7eebec1b5e83b69c)
+- :technologist: [DEV]
+  - Fix some of the file names with respect to linter rule [`lowercase_with_underscores`](https://dart.dev/tools/linter-rules/file_names)
+  - Bump kotlin version to the `1.8.22` (due to `app_settings` requirement)
 
 ## [Ver. `2.8.3`](../releases/tag/2.8.3%2B130) - 18 Jun 2023 (29 Zulkaedah 1444)
 
@@ -21,10 +33,8 @@ _Also, this changelog focused on **Android** releases only. Maaf, web release di
 - :arrow_up: Update dependencies.
   - major: [package_info_plus](https://pub.dev/packages/package_info_plus), [device_info_plus](https://pub.dev/packages/device_info_plus), [share_plus](https://pub.dev/packages/share_plus), [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications), [google_mobile_ads](https://pub.dev/packages/google_mobile_ads)
 - :technologist: [DEV]
-  - Reports platforms error to Crashlytics a78f5086bdb74b97c496e530f1c71f1b342bd954
-  - Fix some lint errors 203cb8dba1019aeb8c3d3755912fe127b48c1882
-
-**Full Changelog**: https://github.com/mptwaktusolat/app_waktu_solat_malaysia/compare/2.8.0+126...2.8.1+128
+  - Reports platforms error to Crashlytics [a78f508](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/commit/a78f5086bdb74b97c496e530f1c71f1b342bd954)
+  - Fix some lint errors [203cb8d](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/commit/203cb8dba1019aeb8c3d3755912fe127b48c1882)
 
 ## [Ver. `2.8.0`](../releases/tag/2.8.0%2B126) - 22 April 2023 (1 Syawal 1444)
 
