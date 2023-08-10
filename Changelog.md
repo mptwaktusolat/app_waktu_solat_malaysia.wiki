@@ -1,7 +1,13 @@
-_**Q:** How this is difference to the one in [Releases](../releases) page?
-**A:** This one excludes the pre-releases changelog. IOW, this changelog page is what the end-user would cares about._
+## [Ver. `2.9.1`](../releases/tag/2.9.1%2B133) - 10 August 2023 (23 Muharram 1445)
 
-_This changelog is relevant for **Android** releases only._
+- 🐛 Possible fix to [#203](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/203) again. Crashlytics dashboard are full of this issue. 🤷
+- 💄 Update text not visible on button. [Screenshot](https://imgur.com/HomLSib)
+- 🔒 Allow expired certificate from [mpt-server](https://mpt-server.vercel.app). This is to allow prayer data to fetched when running on older Android versions.
+- ⬆️ Update dependencies
+- 💄 Opted in to use [badges](https://pub.dev/packages/badges) package instead of custom widget [Screenshots](https://imgur.com/a/rdEiEJ6)
+- :technologist: [DEV]
+  - Renamed files to follow Dart naming conventions 1699404 c32e3ff ba95b70
+  - Fixed imports conventions 2e949d6
 
 ## [Ver. `2.9.0`](../releases/tag/2.9.0%2B132) - 15 July 2023 (27 Zulhijjah 1444)
 
