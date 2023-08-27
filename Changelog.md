@@ -1,3 +1,12 @@
+## [Ver. `2.9.2`](../releases/tag/2.9.2%2B134) - 27 August 2023 (10 Safar 1445)
+
+- :lipstick: Added **monochrome icons** variant. For device with support of theme icons (Android 13+), the app icon will match the system wallpapers. [[Screenshots]](https://imgur.com/a/0o1CEcL)
+- :arrow_up: Update dependencies (and upgraded to latest Flutter stable 3.13.x)
+- :sparkles: **Autoscroll to current day** row in full timetable page. [[See Tweet]](https://twitter.com/iqfareez/status/1694489825674682702?s=20)
+- :sparkles: Added nice, subtle and welcoming **entry animation** for the prayer time list. [[See Tweet]](https://twitter.com/iqfareez/status/1695646043210445294?s=20)
+- :technologist: [DEV]
+  - Code cleaning and refactoring
+
 ## [Ver. `2.9.1`](../releases/tag/2.9.1%2B133) - 10 August 2023 (23 Muharram 1445)
 
 - 🐛 Possible fix to [#203](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/203) again. Crashlytics dashboard are full of this issue. 🤷
