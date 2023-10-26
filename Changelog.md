@@ -1,3 +1,10 @@
+## [Ver. `2.9.3`](../releases/tag/2.9.3%2B135) - 19 October 2023
+
+- :globe_with_meridians: Add missing **Malay translations** in manual zone selector page
+- :arrow_up: Upgrade dependencies (including multiple major version packages)
+- :technologist: [DEV]
+  - Fix lints rule
+
 ## [Ver. `2.9.2`](../releases/tag/2.9.2%2B134) - 27 August 2023 (10 Safar 1445)
 
 - :lipstick: Added **monochrome icons** variant. For device with support of theme icons (Android 13+), the app icon will match the system wallpapers. [[Screenshots]](https://imgur.com/a/0o1CEcL)
@@ -9,7 +16,7 @@
 
 ## [Ver. `2.9.1`](../releases/tag/2.9.1%2B133) - 10 August 2023 (23 Muharram 1445)
 
-- 🐛 Possible fix to [#203](https://github.com/mptwaktusolat/app_waktu_solat_malaysia/issues/203) again. Crashlytics dashboard are full of this issue. 🤷
+- 🐛 Possible fix to [#203](../issues/203) again. Crashlytics dashboard are full of this issue. 🤷
 - 💄 Update text not visible on button. [Screenshot](https://imgur.com/HomLSib)
 - 🔒 Allow expired certificate from [mpt-server](https://mpt-server.vercel.app). This is to allow prayer data to fetched when running on older Android versions.
 - ⬆️ Update dependencies
