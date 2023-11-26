@@ -1,3 +1,12 @@
+## [Ver. `2.10.0`](../releases/tag/2.10.0%2B136) - 26 November 2023
+
+- :sparkles: Added feature to download/save/print monthly prayer times timetable. [[Demo]](https://imgur.com/O8lOXkn)
+- :arrow_up: Upgrade dependencies
+- :arrow_up: Bump Android `minSdkVersion` to 21 (Due to `fluttertoast` plugin)
+- :bug: Fix visual bug that cause the header in full timetable page not reacting on scroll.
+- :technologist: [DEV]
+  - Fix lints etc.
+
 ## [Ver. `2.9.3`](../releases/tag/2.9.3%2B135) - 19 October 2023
 
 - :globe_with_meridians: Add missing **Malay translations** in manual zone selector page
