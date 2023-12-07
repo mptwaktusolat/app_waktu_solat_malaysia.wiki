@@ -1,3 +1,7 @@
+## [Ver. `2.10.1`](../releases/tag/2.10.1%2B137) - 5 December 2023
+
+- :rewind: Revert [`PopScope` migration](https://docs.flutter.dev/release/breaking-changes/android-predictive-back#migration-guide) as it breaks the manual location selector dialog. [[Video]](https://imgur.com/a/prW2NsL)
+
 ## [Ver. `2.10.0`](../releases/tag/2.10.0%2B136) - 26 November 2023
 
 - :sparkles: Added feature to download/save/print monthly prayer times timetable. [[Demo]](https://imgur.com/O8lOXkn)
