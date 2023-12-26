@@ -1,3 +1,9 @@
+## [Ver. `2.11.0`](../releases/tag/2.11.0%2B140) - 27 December 2023 (14 Jamadilakhir 1445)
+
+- :sparkles: Add [Android Homescreen widget](../pull/214). Finally closes issue [#9](../issues/9)
+- :bug: Fix autoscroll 'terlajak' in full prayer timetable. Issue [#213](../issues/213)
+- :sparkles: Request to schedule exact alarm notification for Android 13+
+
 ## [Ver. `2.10.1`](../releases/tag/2.10.1%2B137) - 5 December 2023
 
 - :rewind: Revert [`PopScope` migration](https://docs.flutter.dev/release/breaking-changes/android-predictive-back#migration-guide) as it breaks the manual location selector dialog. [[Video]](https://imgur.com/a/prW2NsL)
