@@ -1,3 +1,5 @@
+# Changelogs are migrated to https://waktusolat.app/en/changelog
+
 ## [Ver. `2.11.0`](../releases/tag/2.11.0%2B140) - 27 December 2023 (14 Jamadilakhir 1445)
 
 - :sparkles: Add [Android Homescreen widget](../pull/214). Finally closes issue [#9](../issues/9)
