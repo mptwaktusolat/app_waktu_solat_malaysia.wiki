@@ -1,4 +1,4 @@
-## Updated version: https://waktusolat.iqfareez.com/privacy-policy
+## Updated version: https://waktusolat.app/ms/privacy-policy
 
 Muhammad Fareez Iqmal built the **Malaysia Prayer Time 2023** app as an Open-Source app. This SERVICE is provided by Muhammad Fareez Iqmal at no cost and is intended for use as is.
 
